@@ -1,0 +1,119 @@
+<div class="video-item" data-href="videos/Albert_Einstein_was_asked_to_be_President_of_Israel.mp4" data-thumb="videos/Albert_Einstein_was_asked_to_be_President_of_Israel.jpg" data-title="Albert Einstein was asked to be President of Israel">
+    <img class="thumb" src="videos/Albert_Einstein_was_asked_to_be_President_of_Israel.jpg" alt="Miniature">
+    <div class="video-title">Albert Einstein was asked to be President of Israel</div>
+</div>
+
+<div class="video-item" data-href="videos/Cousins_At_War_King_George_V,_Kaiser_Wilhelm_II,_and_Tsar_Nicholas_II.mp4" data-thumb="videos/Cousins_At_War_King_George_V,_Kaiser_Wilhelm_II,_and_Tsar_Nicholas_II.jpg" data-title="Cousins At War: King George V, Kaiser Wilhelm II, and Tsar Nicholas II">
+    <img class="thumb" src="videos/Cousins_At_War_King_George_V,_Kaiser_Wilhelm_II,_and_Tsar_Nicholas_II.jpg" alt="Miniature">
+    <div class="video-title">Cousins At War: King George V, Kaiser Wilhelm II, and Tsar Nicholas II</div>
+</div>
+
+<div class="video-item" data-href="videos/Did_you_know_â€œHello_as_a_telephone_greeting_was_first_suggested_by_Thomas_Edison..mp4" data-thumb="videos/Did_you_know_â€œHello_as_a_telephone_greeting_was_first_suggested_by_Thomas_Edison..jpg" data-title="Did you know "Hello" as a telephone greeting was first suggested by Thomas Edison?">
+    <img class="thumb" src="videos/Did_you_know_â€œHello_as_a_telephone_greeting_was_first_suggested_by_Thomas_Edison..jpg" alt="Miniature">
+    <div class="video-title">Did you know "Hello" as a telephone greeting was first suggested by Thomas Edison?</div>
+</div>
+
+<div class="video-item" data-href="videos/The_First_Boxing_Match_Ever_Filmed.mp4" data-thumb="videos/The_First_Boxing_Match_Ever_Filmed.jpg" data-title="The First Boxing Match Ever Filmed">
+    <img class="thumb" src="videos/The_First_Boxing_Match_Ever_Filmed.jpg" alt="Miniature">
+    <div class="video-title">The First Boxing Match Ever Filmed</div>
+</div>
+
+<div class="video-item" data-href="videos/The_First_Ever_Photograph_of_a_Person.mp4" data-thumb="videos/The_First_Ever_Photograph_of_a_Person.jpg" data-title="The First Ever Photograph of a Person">
+    <img class="thumb" src="videos/The_First_Ever_Photograph_of_a_Person.jpg" alt="Miniature">
+    <div class="video-title">The First Ever Photograph of a Person</div>
+</div>
+
+<div class="video-item" data-href="videos/The_First_US_President_to_be_Photographed.mp4" data-thumb="videos/The_First_US_President_to_be_Photographed.jpg" data-title="The First US President to be Photographed">
+    <img class="thumb" src="videos/The_First_US_President_to_be_Photographed.jpg" alt="Miniature">
+    <div class="video-title">The First US President to be Photographed</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Last_Living_Veteran_of_the_American_Revolutionary_War.mp4" data-thumb="videos/The_Last_Living_Veteran_of_the_American_Revolutionary_War.jpg" data-title="The Last Living Veteran of the American Revolutionary War">
+    <img class="thumb" src="videos/The_Last_Living_Veteran_of_the_American_Revolutionary_War.jpg" alt="Miniature">
+    <div class="video-title">The Last Living Veteran of the American Revolutionary War</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Last_Photo_of_Ulysses_S._Grant.mp4" data-thumb="videos/The_Last_Photo_of_Ulysses_S._Grant.jpg" data-title="The Last Photo of Ulysses S. Grant">
+    <img class="thumb" src="videos/The_Last_Photo_of_Ulysses_S._Grant.jpg" alt="Miniature">
+    <div class="video-title">The Last Photo of Ulysses S. Grant</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Last_Photograph_of_Nikola_Tesla.mp4" data-thumb="videos/The_Last_Photograph_of_Nikola_Tesla.jpg" data-title="The Last Photograph of Nikola Tesla">
+    <img class="thumb" src="videos/The_Last_Photograph_of_Nikola_Tesla.jpg" alt="Miniature">
+    <div class="video-title">The Last Photograph of Nikola Tesla</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Last_Photograph_of_President_Franklin_D._Roosevelt.mp4" data-thumb="videos/The_Last_Photograph_of_President_Franklin_D._Roosevelt.jpg" data-title="The Last Photograph of President Franklin D. Roosevelt">
+    <img class="thumb" src="videos/The_Last_Photograph_of_President_Franklin_D._Roosevelt.jpg" alt="Miniature">
+    <div class="video-title">The Last Photograph of President Franklin D. Roosevelt</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Last_Photograph_of_Vladimir_Lenin.mp4" data-thumb="videos/The_Last_Photograph_of_Vladimir_Lenin.jpg" data-title="The Last Photograph of Vladimir Lenin">
+    <img class="thumb" src="videos/The_Last_Photograph_of_Vladimir_Lenin.jpg" alt="Miniature">
+    <div class="video-title">The Last Photograph of Vladimir Lenin</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Most_Expensive_War_in_History.mp4" data-thumb="videos/The_Most_Expensive_War_in_History.jpg" data-title="The Most Expensive War in History">
+    <img class="thumb" src="videos/The_Most_Expensive_War_in_History.jpg" alt="Miniature">
+    <div class="video-title">The Most Expensive War in History</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Oldest_Native_American_to_Ever_Live_137_year_old_White_Wolf_Chief_John_Smith.mp4" data-thumb="videos/The_Oldest_Native_American_to_Ever_Live_137_year_old_White_Wolf_Chief_John_Smith.jpg" data-title="The Oldest Native American to Ever Live: 137 year old White Wolf Chief John Smith">
+    <img class="thumb" src="videos/The_Oldest_Native_American_to_Ever_Live_137_year_old_White_Wolf_Chief_John_Smith.jpg" alt="Miniature">
+    <div class="video-title">The Oldest Native American to Ever Live: 137 year old White Wolf Chief John Smith</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Shortest_President_of_the_United_States.mp4" data-thumb="videos/The_Shortest_President_of_the_United_States.jpg" data-title="The Shortest President of the United States">
+    <img class="thumb" src="videos/The_Shortest_President_of_the_United_States.jpg" alt="Miniature">
+    <div class="video-title">The Shortest President of the United States</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Story_of_Adam_Link_Last_Veterans_of_the_American_Revolutionary_War.mp4" data-thumb="videos/The_Story_of_Adam_Link_Last_Veterans_of_the_American_Revolutionary_War.jpg" data-title="The Story of Adam Link: Last Veterans of the American Revolutionary War">
+    <img class="thumb" src="videos/The_Story_of_Adam_Link_Last_Veterans_of_the_American_Revolutionary_War.jpg" alt="Miniature">
+    <div class="video-title">The Story of Adam Link: Last Veterans of the American Revolutionary War</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Story_of_Alexander_Millener_Last_Veterans_of_the_American_Revolutionary_War.mp4" data-thumb="videos/The_Story_of_Alexander_Millener_Last_Veterans_of_the_American_Revolutionary_War.jpg" data-title="The Story of Alexander Millener: Last Veterans of the American Revolutionary War">
+    <img class="thumb" src="videos/The_Story_of_Alexander_Millener_Last_Veterans_of_the_American_Revolutionary_War.jpg" alt="Miniature">
+    <div class="video-title">The Story of Alexander Millener: Last Veterans of the American Revolutionary War</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Story_of_Daniel_Waldo_Last_Veterans_of_the_American_Revolutionary_War.mp4" data-thumb="videos/The_Story_of_Daniel_Waldo_Last_Veterans_of_the_American_Revolutionary_War.jpg" data-title="The Story of Daniel Waldo: Last Veterans of the American Revolutionary War">
+    <img class="thumb" src="videos/The_Story_of_Daniel_Waldo_Last_Veterans_of_the_American_Revolutionary_War.jpg" alt="Miniature">
+    <div class="video-title">The Story of Daniel Waldo: Last Veterans of the American Revolutionary War</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Tallest_Person_to_Ever_Live_8ft_11in_Robert_Wadlow.mp4" data-thumb="videos/The_Tallest_Person_to_Ever_Live_8ft_11in_Robert_Wadlow.jpg" data-title="The Tallest Person to Ever Live: 8ft 11in Robert Wadlow">
+    <img class="thumb" src="videos/The_Tallest_Person_to_Ever_Live_8ft_11in_Robert_Wadlow.jpg" alt="Miniature">
+    <div class="video-title">The Tallest Person to Ever Live: 8ft 11in Robert Wadlow</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Tallest_Soldier_to_fight_in_World_War_2.mp4" data-thumb="videos/The_Tallest_Soldier_to_fight_in_World_War_2.jpg" data-title="The Tallest Soldier to fight in World War 2">
+    <img class="thumb" src="videos/The_Tallest_Soldier_to_fight_in_World_War_2.jpg" alt="Miniature">
+    <div class="video-title">The Tallest Soldier to fight in World War 2</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Tallest_US_President_in_History.mp4" data-thumb="videos/The_Tallest_US_President_in_History.jpg" data-title="The Tallest US President in History">
+    <img class="thumb" src="videos/The_Tallest_US_President_in_History.jpg" alt="Miniature">
+    <div class="video-title">The Tallest US President in History</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Youngest_British_Soldier_in_World_War_I.mp4" data-thumb="videos/The_Youngest_British_Soldier_in_World_War_I.jpg" data-title="The Youngest British Soldier in World War I">
+    <img class="thumb" src="videos/The_Youngest_British_Soldier_in_World_War_I.jpg" alt="Miniature">
+    <div class="video-title">The Youngest British Soldier in World War I</div>
+</div>
+
+<div class="video-item" data-href="videos/What_was_the_first_selfie_in_history.mp4" data-thumb="videos/What_was_the_first_selfie_in_history.jpg" data-title="What was the first selfie in history?">
+    <img class="thumb" src="videos/What_was_the_first_selfie_in_history.jpg" alt="Miniature">
+    <div class="video-title">What was the first selfie in history?</div>
+</div>
+
+<div class="video-item" data-href="videos/Who_was_the_Shortest_President_in_World_History.mp4" data-thumb="videos/Who_was_the_Shortest_President_in_World_History.jpg" data-title="Who was the Shortest President in World History?">
+    <img class="thumb" src="videos/Who_was_the_Shortest_President_in_World_History.jpg" alt="Miniature">
+    <div class="video-title">Who was the Shortest President in World History?</div>
+</div>
+
+<div class="video-item" data-href="videos/Woodrow_Wilson_1918_Restored.mp4" data-thumb="videos/Woodrow_Wilson_1918_Restored.jpg" data-title="Woodrow Wilson 1918 Restored">
+    <img class="thumb" src="videos/Woodrow_Wilson_1918_Restored.jpg" alt="Miniature">
+    <div class="video-title">Woodrow Wilson 1918 Restored</div>
+</div>

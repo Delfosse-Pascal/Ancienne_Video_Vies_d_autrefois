@@ -1,0 +1,34 @@
+<div class="video-item" data-href="videos/Interesting_Historical_Photos_Part_3_Military_Dog_Sergeant_Stubby.mp4" data-thumb="videos/Interesting_Historical_Photos_Part_3_Military_Dog_Sergeant_Stubby.jpg" data-title="Interesting Historical Photos Part 3: Military Dog Sergeant Stubby">
+    <img class="thumb" src="videos/Interesting_Historical_Photos_Part_3_Military_Dog_Sergeant_Stubby.jpg" alt="Miniature">
+    <div class="video-title">Interesting Historical Photos Part 3: Military Dog Sergeant Stubby</div>
+</div>
+
+<div class="video-item" data-href="videos/Interesting_Historical_Photos_Part_4_Emmeline_Pankhurst_Arrested.mp4" data-thumb="videos/Interesting_Historical_Photos_Part_4_Emmeline_Pankhurst_Arrested.jpg" data-title="Interesting Historical Photos Part 4: Emmeline Pankhurst Arrested">
+    <img class="thumb" src="videos/Interesting_Historical_Photos_Part_4_Emmeline_Pankhurst_Arrested.jpg" alt="Miniature">
+    <div class="video-title">Interesting Historical Photos Part 4: Emmeline Pankhurst Arrested</div>
+</div>
+
+<div class="video-item" data-href="videos/Interesting_Historical_Photos_Part_5_Neil_Armstrong_After_the_Moonwalk.mp4" data-thumb="videos/Interesting_Historical_Photos_Part_5_Neil_Armstrong_After_the_Moonwalk.jpg" data-title="Interesting Historical Photos Part 5: Neil Armstrong After the Moonwalk">
+    <img class="thumb" src="videos/Interesting_Historical_Photos_Part_5_Neil_Armstrong_After_the_Moonwalk.jpg" alt="Miniature">
+    <div class="video-title">Interesting Historical Photos Part 5: Neil Armstrong After the Moonwalk</div>
+</div>
+
+<div class="video-item" data-href="videos/Interesting_Historical_Photos_Part_6_Grotto_in_an_Iceberg.mp4" data-thumb="videos/Interesting_Historical_Photos_Part_6_Grotto_in_an_Iceberg.jpg" data-title="Interesting Historical Photos Part 6: Grotto in an Iceberg">
+    <img class="thumb" src="videos/Interesting_Historical_Photos_Part_6_Grotto_in_an_Iceberg.jpg" alt="Miniature">
+    <div class="video-title">Interesting Historical Photos Part 6: Grotto in an Iceberg</div>
+</div>
+
+<div class="video-item" data-href="videos/Interesting_Historical_Photos_Part_7_Antwerp_celebrating_the_Armistice.mp4" data-thumb="videos/Interesting_Historical_Photos_Part_7_Antwerp_celebrating_the_Armistice.jpg" data-title="Interesting Historical Photos Part 7: Antwerp celebrating the Armistice">
+    <img class="thumb" src="videos/Interesting_Historical_Photos_Part_7_Antwerp_celebrating_the_Armistice.jpg" alt="Miniature">
+    <div class="video-title">Interesting Historical Photos Part 7: Antwerp celebrating the Armistice</div>
+</div>
+
+<div class="video-item" data-href="videos/Interesting_Historical_Photos_Part_1_Japanese_Samurai_in_Egypt.mp4" data-thumb="videos/Interesting_Historical_Photos_Part_1_Japanese_Samurai_in_Egypt.jpg" data-title="Interesting Historical Photos Part 1: Japanese Samurai in Egypt">
+    <img class="thumb" src="videos/Interesting_Historical_Photos_Part_1_Japanese_Samurai_in_Egypt.jpg" alt="Miniature">
+    <div class="video-title">Interesting Historical Photos Part 1: Japanese Samurai in Egypt</div>
+</div>
+
+<div class="video-item" data-href="videos/Interesting_Historical_Photos_Part_2_Statue_of_Liberty_in_Paris_in_1878.mp4" data-thumb="videos/Interesting_Historical_Photos_Part_2_Statue_of_Liberty_in_Paris_in_1878.jpg" data-title="Interesting Historical Photos Part 2: Statue of Liberty in Paris in 1878">
+    <img class="thumb" src="videos/Interesting_Historical_Photos_Part_2_Statue_of_Liberty_in_Paris_in_1878.jpg" alt="Miniature">
+    <div class="video-title">Interesting Historical Photos Part 2: Statue of Liberty in Paris in 1878</div>
+</div>

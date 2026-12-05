@@ -1,0 +1,124 @@
+<div class="video-item" data-href="videos/Abraham_Lincoln_Through_the_Years.mp4" data-thumb="videos/Abraham_Lincoln_Through_the_Years.jpg" data-title="Abraham Lincoln Through the Years">
+    <img class="thumb" src="videos/Abraham_Lincoln_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Abraham Lincoln Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Albert_Einstein_Through_the_Years.mp4" data-thumb="videos/Albert_Einstein_Through_the_Years.jpg" data-title="Albert Einstein Through the Years">
+    <img class="thumb" src="videos/Albert_Einstein_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Albert Einstein Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Charlie_Chaplin_Through_the_Years.mp4" data-thumb="videos/Charlie_Chaplin_Through_the_Years.jpg" data-title="Charlie Chaplin Through the Years">
+    <img class="thumb" src="videos/Charlie_Chaplin_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Charlie Chaplin Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Elvis_Presley_Through_the_Years.mp4" data-thumb="videos/Elvis_Presley_Through_the_Years.jpg" data-title="Elvis Presley Through the Years">
+    <img class="thumb" src="videos/Elvis_Presley_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Elvis Presley Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Fidel_Castro_Through_the_Years.mp4" data-thumb="videos/Fidel_Castro_Through_the_Years.jpg" data-title="Fidel Castro Through the Years">
+    <img class="thumb" src="videos/Fidel_Castro_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Fidel Castro Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Franklin_D_Roosevelt_Through_The_Years.mp4" data-thumb="videos/Franklin_D_Roosevelt_Through_The_Years.jpg" data-title="Franklin D. Roosevelt Through The Years">
+    <img class="thumb" src="videos/Franklin_D_Roosevelt_Through_The_Years.jpg" alt="Miniature">
+    <div class="video-title">Franklin D. Roosevelt Through The Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Freddie_Mercury_Through_the_Years.mp4" data-thumb="videos/Freddie_Mercury_Through_the_Years.jpg" data-title="Freddie Mercury Through the Years">
+    <img class="thumb" src="videos/Freddie_Mercury_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Freddie Mercury Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Harriet_Tubman_Through_the_Years.mp4" data-thumb="videos/Harriet_Tubman_Through_the_Years.jpg" data-title="Harriet Tubman Through the Years">
+    <img class="thumb" src="videos/Harriet_Tubman_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Harriet Tubman Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Harry_Truman_Through_the_Years.mp4" data-thumb="videos/Harry_Truman_Through_the_Years.jpg" data-title="Harry Truman Through the Years">
+    <img class="thumb" src="videos/Harry_Truman_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Harry Truman Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/J_Robert_Oppenheimer_Through_the_Years.mp4" data-thumb="videos/J_Robert_Oppenheimer_Through_the_Years.jpg" data-title="J. Robert Oppenheimer Through the Years">
+    <img class="thumb" src="videos/J_Robert_Oppenheimer_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">J. Robert Oppenheimer Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/John_F_Kennedy_Through_the_Years.mp4" data-thumb="videos/John_F_Kennedy_Through_the_Years.jpg" data-title="John F. Kennedy Through the Years">
+    <img class="thumb" src="videos/John_F_Kennedy_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">John F. Kennedy Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Marie_Curie_Through_the_Years.mp4" data-thumb="videos/Marie_Curie_Through_the_Years.jpg" data-title="Marie Curie Through the Years">
+    <img class="thumb" src="videos/Marie_Curie_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Marie Curie Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Marilyn_Monroe_Through_the_Years.mp4" data-thumb="videos/Marilyn_Monroe_Through_the_Years.jpg" data-title="Marilyn Monroe Through the Years">
+    <img class="thumb" src="videos/Marilyn_Monroe_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Marilyn Monroe Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Martin_Luther_King_Through_the_Years.mp4" data-thumb="videos/Martin_Luther_King_Through_the_Years.jpg" data-title="Martin Luther King Through the Years">
+    <img class="thumb" src="videos/Martin_Luther_King_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Martin Luther King Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Nelson_Mandela_Through_the_Years.mp4" data-thumb="videos/Nelson_Mandela_Through_the_Years.jpg" data-title="Nelson Mandela Through the Years">
+    <img class="thumb" src="videos/Nelson_Mandela_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Nelson Mandela Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Nikola_Tesla_Through_the_Years.mp4" data-thumb="videos/Nikola_Tesla_Through_the_Years.jpg" data-title="Nikola Tesla Through the Years">
+    <img class="thumb" src="videos/Nikola_Tesla_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Nikola Tesla Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Paul_McCartney_Through_the_Years.mp4" data-thumb="videos/Paul_McCartney_Through_the_Years.jpg" data-title="Paul McCartney Through the Years">
+    <img class="thumb" src="videos/Paul_McCartney_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Paul McCartney Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Queen_Elizabeth_II_Through_the_Years.mp4" data-thumb="videos/Queen_Elizabeth_II_Through_the_Years.jpg" data-title="Queen Elizabeth II Through the Years">
+    <img class="thumb" src="videos/Queen_Elizabeth_II_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Queen Elizabeth II Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Queen_Victoria_Through_the_Years.mp4" data-thumb="videos/Queen_Victoria_Through_the_Years.jpg" data-title="Queen Victoria Through the Years">
+    <img class="thumb" src="videos/Queen_Victoria_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Queen Victoria Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Robert_Wadlow_Through_the_Years.mp4" data-thumb="videos/Robert_Wadlow_Through_the_Years.jpg" data-title="Robert Wadlow Through the Years">
+    <img class="thumb" src="videos/Robert_Wadlow_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Robert Wadlow Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Teddy_Roosevelt_Through_the_Years.mp4" data-thumb="videos/Teddy_Roosevelt_Through_the_Years.jpg" data-title="Teddy Roosevelt Through the Years">
+    <img class="thumb" src="videos/Teddy_Roosevelt_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Teddy Roosevelt Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Thomas_Edison_Through_the_Years.mp4" data-thumb="videos/Thomas_Edison_Through_the_Years.jpg" data-title="Thomas Edison Through the Years">
+    <img class="thumb" src="videos/Thomas_Edison_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Thomas Edison Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Tsar_Nicholas_II_Through_the_Years.mp4" data-thumb="videos/Tsar_Nicholas_II_Through_the_Years.jpg" data-title="Tsar Nicholas II Through the Years">
+    <img class="thumb" src="videos/Tsar_Nicholas_II_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Tsar Nicholas II Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Ulysses_S_Grant_Through_the_Years.mp4" data-thumb="videos/Ulysses_S_Grant_Through_the_Years.jpg" data-title="Ulysses S. Grant Through the Years">
+    <img class="thumb" src="videos/Ulysses_S_Grant_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Ulysses S. Grant Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Winston_Churchill_Through_The_Years.mp4" data-thumb="videos/Winston_Churchill_Through_The_Years.jpg" data-title="Winston Churchill Through The Years">
+    <img class="thumb" src="videos/Winston_Churchill_Through_The_Years.jpg" alt="Miniature">
+    <div class="video-title">Winston Churchill Through The Years</div>
+</div>

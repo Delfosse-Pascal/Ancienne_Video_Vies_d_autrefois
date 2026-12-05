@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Vies d'autrefois — Collection vidéo</title>
+  <meta name="description" content="Présentation responsive d'une collection de vidéos 'vie d'ancien temps'.">
+  <style>
+    :root {
+      --accent: #8b5e3c;
+      --muted: #f4efe8;
+      --gold: #c59a5a;
+      --radius: 14px;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background-image: url('https://www.transparenttextures.com/patterns/aged-paper.png');
+      background-color: #f8f1e0;
+      background-repeat: repeat;
+      background-attachment: fixed;
+      color: #2b221b;
+    }
+
+    #themeToggle {
+      border: none;
+      background: var(--accent);
+      color: white;
+      padding: 0.4rem 0.8rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      transition: background 0.3s;
+    }
+    #themeToggle:hover {
+      background: var(--gold);
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(90deg,#fff,var(--muted));
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .brand h1 {
+      margin:0;
+      font-size:1.5rem;
+      color: var(--accent);
+    }
+    nav a {
+      margin-left:1rem;
+      text-decoration:none;
+      color:#2b221b;
+      font-weight:bold;
+    }
+    nav a:hover { color: var(--accent); }
+
+    main {
+      max-width: 1200px;
+      margin: 1rem auto;
+      padding: 1rem;
+    }
+    .player-card {
+      background:white;
+      border-radius: var(--radius);
+      padding:1rem;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+      margin-bottom:1.5rem;
+    }
+
+    /* Lecteur principal corrigé */
+    .big-player {
+      width:100%;
+      aspect-ratio:16/9;
+      background:#000;
+      border-radius:10px;
+      overflow:hidden; /* Empêche tout dépassement */
+      position: relative;
+    }
+    .big-player video {
+      width:100%;
+      height:100%;
+      object-fit: contain; /* Affiche toute l'image sans couper */
+      border-radius:10px;
+      background:#000;
+    }
+
+    .grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+      gap:1rem;
+    }
+    .video-item {
+      background:#fff;
+      border-radius:8px;
+      padding:0.5rem;
+      box-shadow:0 2px 6px rgba(0,0,0,0.1);
+      display:flex;
+      flex-direction:column;
+      cursor:pointer;
+    }
+    .thumb {
+      width:100%;
+      border-radius:6px;
+    }
+    .video-title {
+      text-align:center;
+      font-size:0.9rem;
+      margin-top:0.4rem;
+    }
+    footer {
+      text-align:center;
+      padding:1rem;
+      background:var(--muted);
+      margin-top:2rem;
+    }
+    .pagination {
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      margin-top:1rem;
+      gap:0.5rem;
+    }
+    .btn {
+      padding:0.4rem 0.8rem;
+      border:none;
+      border-radius:6px;
+      cursor:pointer;
+      background:var(--accent);
+      color:white;
+    }
+    .btn.active { background: var(--gold); }
+
+    /* Voile doré translucide */
+    body::before {
+      content:"";
+      position:fixed;
+      inset:0;
+      background:linear-gradient(180deg, rgba(197,154,90,0.25), rgba(139,94,60,0.25));
+      pointer-events:none;
+      z-index:0;
+    }
+    main, header, footer { position: relative; z-index:1; }
+
+    /* Mode sombre automatique */
+    @media (prefers-color-scheme: dark) {
+      body { background-color:#1e1b17; color:#e8e2d4; }
+      body::before { background: radial-gradient(circle at 50% 30%, rgba(60,80,120,0.35), rgba(15,15,20,0.8)); }
+      header, footer { background: linear-gradient(180deg, rgba(40,40,50,0.85), rgba(20,20,25,0.85)); color:#f2e6d2; box-shadow:0 4px 14px rgba(0,0,0,0.4); }
+      nav a { color:#d6c6a8; }
+      nav a:hover { color:#f5e3b2; }
+      .video-item { background: rgba(255,255,255,0.08); box-shadow:0 2px 6px rgba(0,0,0,0.4); color:#f0e8d8; }
+      .player-card { background: rgba(255,255,255,0.05); color:#f0e8d8; }
+    }
+
+    /* Mode sombre manuel */
+    body.dark-mode {
+      background-color:#1e1b17;
+      color:#e8e2d4;
+    }
+    body.dark-mode::before {
+      background: radial-gradient(circle at 50% 30%, rgba(60,80,120,0.35), rgba(15,15,20,0.8));
+    }
+    body.dark-mode header, body.dark-mode footer {
+      background: linear-gradient(180deg, rgba(40,40,50,0.85), rgba(20,20,25,0.85));
+      color:#f2e6d2;
+      box-shadow:0 4px 14px rgba(0,0,0,0.4);
+    }
+    body.dark-mode nav a { color:#d6c6a8; }
+    body.dark-mode nav a:hover { color:#f5e3b2; }
+    body.dark-mode .video-item { background: rgba(255,255,255,0.08); box-shadow:0 2px 6px rgba(0,0,0,0.4); color:#f0e8d8; }
+    body.dark-mode .player-card { background: rgba(255,255,255,0.05); color:#f0e8d8; }
+  </style>
+
+    <link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+    <link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+    <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+    <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><h1>Vies d'autrefois</h1></div>
+    <nav>
+      <a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html">Retour a l'accueil du site</a>
+      <a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index_des_videos_ancienne.html">Index des vidéos ancienne</a>
+    </nav>
+    <button id="themeToggle" class="btn">🌞 / 🌜</button>
+  </header>
+
+  <main>
+    <!-- Lecteur principal -->
+    <section class="player-card">
+      <h2>Lecteur principal</h2>
+      <div class="big-player">
+        <video id="bigVideo" controls poster="videos/A_few_techniques_how_I_restore_black_and_white_video_before_colorization.jpg">
+          <source src="videos/A_few_techniques_how_I_restore_black_and_white_video_before_colorization.mp4" type="video/mp4">
+          Votre navigateur ne prend pas en charge la lecture vidéo.
+        </video>
+      </div>
+      <div id="currentTitle" style="margin-top:0.5rem;font-weight:bold;">
+        Titre : A few techniques; how I restore black and white video before colorization
+      </div>
+    </section>
+
+    <!-- Grille des miniatures -->
+    <section>
+      <div class="grid" id="grid">
+        <!-- Exemple d'une vidéo -->
+        <div class="video-item" data-href="videos/Abraham_Lincoln_Through_the_Years.mp4" data-thumb="videos/Abraham_Lincoln_Through_the_Years.jpg" data-title="Abraham Lincoln Through the Years">
+          <img class="thumb" src="videos/Abraham_Lincoln_Through_the_Years.jpg" alt="Miniature">
+          <div class="video-title">Abraham Lincoln Through the Years</div>
+        </div>
+        <!-- ... ajouter toutes vos autres vidéos ici ... -->
+		<div class="video-item" data-href="videos/Abraham_Lincoln_Through_the_Years.mp4" data-thumb="videos/Abraham_Lincoln_Through_the_Years.jpg" data-title="Abraham Lincoln Through the Years">
+    <img class="thumb" src="videos/Abraham_Lincoln_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Abraham Lincoln Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Albert_Einstein_Through_the_Years.mp4" data-thumb="videos/Albert_Einstein_Through_the_Years.jpg" data-title="Albert Einstein Through the Years">
+    <img class="thumb" src="videos/Albert_Einstein_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Albert Einstein Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Charlie_Chaplin_Through_the_Years.mp4" data-thumb="videos/Charlie_Chaplin_Through_the_Years.jpg" data-title="Charlie Chaplin Through the Years">
+    <img class="thumb" src="videos/Charlie_Chaplin_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Charlie Chaplin Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Elvis_Presley_Through_the_Years.mp4" data-thumb="videos/Elvis_Presley_Through_the_Years.jpg" data-title="Elvis Presley Through the Years">
+    <img class="thumb" src="videos/Elvis_Presley_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Elvis Presley Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Fidel_Castro_Through_the_Years.mp4" data-thumb="videos/Fidel_Castro_Through_the_Years.jpg" data-title="Fidel Castro Through the Years">
+    <img class="thumb" src="videos/Fidel_Castro_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Fidel Castro Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Franklin_D_Roosevelt_Through_The_Years.mp4" data-thumb="videos/Franklin_D_Roosevelt_Through_The_Years.jpg" data-title="Franklin D. Roosevelt Through The Years">
+    <img class="thumb" src="videos/Franklin_D_Roosevelt_Through_The_Years.jpg" alt="Miniature">
+    <div class="video-title">Franklin D. Roosevelt Through The Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Freddie_Mercury_Through_the_Years.mp4" data-thumb="videos/Freddie_Mercury_Through_the_Years.jpg" data-title="Freddie Mercury Through the Years">
+    <img class="thumb" src="videos/Freddie_Mercury_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Freddie Mercury Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Harriet_Tubman_Through_the_Years.mp4" data-thumb="videos/Harriet_Tubman_Through_the_Years.jpg" data-title="Harriet Tubman Through the Years">
+    <img class="thumb" src="videos/Harriet_Tubman_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Harriet Tubman Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Harry_Truman_Through_the_Years.mp4" data-thumb="videos/Harry_Truman_Through_the_Years.jpg" data-title="Harry Truman Through the Years">
+    <img class="thumb" src="videos/Harry_Truman_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Harry Truman Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/J_Robert_Oppenheimer_Through_the_Years.mp4" data-thumb="videos/J_Robert_Oppenheimer_Through_the_Years.jpg" data-title="J. Robert Oppenheimer Through the Years">
+    <img class="thumb" src="videos/J_Robert_Oppenheimer_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">J. Robert Oppenheimer Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/John_F_Kennedy_Through_the_Years.mp4" data-thumb="videos/John_F_Kennedy_Through_the_Years.jpg" data-title="John F. Kennedy Through the Years">
+    <img class="thumb" src="videos/John_F_Kennedy_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">John F. Kennedy Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Marie_Curie_Through_the_Years.mp4" data-thumb="videos/Marie_Curie_Through_the_Years.jpg" data-title="Marie Curie Through the Years">
+    <img class="thumb" src="videos/Marie_Curie_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Marie Curie Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Marilyn_Monroe_Through_the_Years.mp4" data-thumb="videos/Marilyn_Monroe_Through_the_Years.jpg" data-title="Marilyn Monroe Through the Years">
+    <img class="thumb" src="videos/Marilyn_Monroe_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Marilyn Monroe Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Martin_Luther_King_Through_the_Years.mp4" data-thumb="videos/Martin_Luther_King_Through_the_Years.jpg" data-title="Martin Luther King Through the Years">
+    <img class="thumb" src="videos/Martin_Luther_King_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Martin Luther King Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Nelson_Mandela_Through_the_Years.mp4" data-thumb="videos/Nelson_Mandela_Through_the_Years.jpg" data-title="Nelson Mandela Through the Years">
+    <img class="thumb" src="videos/Nelson_Mandela_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Nelson Mandela Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Nikola_Tesla_Through_the_Years.mp4" data-thumb="videos/Nikola_Tesla_Through_the_Years.jpg" data-title="Nikola Tesla Through the Years">
+    <img class="thumb" src="videos/Nikola_Tesla_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Nikola Tesla Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Paul_McCartney_Through_the_Years.mp4" data-thumb="videos/Paul_McCartney_Through_the_Years.jpg" data-title="Paul McCartney Through the Years">
+    <img class="thumb" src="videos/Paul_McCartney_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Paul McCartney Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Queen_Elizabeth_II_Through_the_Years.mp4" data-thumb="videos/Queen_Elizabeth_II_Through_the_Years.jpg" data-title="Queen Elizabeth II Through the Years">
+    <img class="thumb" src="videos/Queen_Elizabeth_II_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Queen Elizabeth II Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Queen_Victoria_Through_the_Years.mp4" data-thumb="videos/Queen_Victoria_Through_the_Years.jpg" data-title="Queen Victoria Through the Years">
+    <img class="thumb" src="videos/Queen_Victoria_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Queen Victoria Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Robert_Wadlow_Through_the_Years.mp4" data-thumb="videos/Robert_Wadlow_Through_the_Years.jpg" data-title="Robert Wadlow Through the Years">
+    <img class="thumb" src="videos/Robert_Wadlow_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Robert Wadlow Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Teddy_Roosevelt_Through_the_Years.mp4" data-thumb="videos/Teddy_Roosevelt_Through_the_Years.jpg" data-title="Teddy Roosevelt Through the Years">
+    <img class="thumb" src="videos/Teddy_Roosevelt_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Teddy Roosevelt Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Thomas_Edison_Through_the_Years.mp4" data-thumb="videos/Thomas_Edison_Through_the_Years.jpg" data-title="Thomas Edison Through the Years">
+    <img class="thumb" src="videos/Thomas_Edison_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Thomas Edison Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Tsar_Nicholas_II_Through_the_Years.mp4" data-thumb="videos/Tsar_Nicholas_II_Through_the_Years.jpg" data-title="Tsar Nicholas II Through the Years">
+    <img class="thumb" src="videos/Tsar_Nicholas_II_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Tsar Nicholas II Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Ulysses_S_Grant_Through_the_Years.mp4" data-thumb="videos/Ulysses_S_Grant_Through_the_Years.jpg" data-title="Ulysses S. Grant Through the Years">
+    <img class="thumb" src="videos/Ulysses_S_Grant_Through_the_Years.jpg" alt="Miniature">
+    <div class="video-title">Ulysses S. Grant Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Winston_Churchill_Through_The_Years.mp4" data-thumb="videos/Winston_Churchill_Through_The_Years.jpg" data-title="Winston Churchill Through The Years">
+    <img class="thumb" src="videos/Winston_Churchill_Through_The_Years.jpg" alt="Miniature">
+    <div class="video-title">Winston Churchill Through The Years</div>
+</div>
+      </div>
+      <div class="pagination" id="pagination"></div>
+    </section>
+  </main>
+
+  <footer>© Vies d'autrefois — Souvenirs en pellicule</footer>
+
+  <script>
+    // Pagination et lecture
+    const PER_PAGE = 10;
+    const grid = document.getElementById('grid');
+    const pagination = document.getElementById('pagination');
+    const bigVideo = document.getElementById('bigVideo');
+    const currentTitle = document.getElementById('currentTitle');
+    let items = [...grid.querySelectorAll('.video-item')];
+
+    function renderPage(page){
+      const pages = Math.ceil(items.length / PER_PAGE);
+      items.forEach(it => it.style.display = 'none');
+      const start = (page-1)*PER_PAGE;
+      items.slice(start,start+PER_PAGE).forEach(it => it.style.display='flex');
+      pagination.innerHTML='';
+      if(page>1){ const b=document.createElement('button'); b.textContent='«'; b.className='btn'; b.onclick=()=>renderPage(page-1); pagination.appendChild(b); }
+      for(let i=1;i<=pages;i++){ const btn=document.createElement('button'); btn.textContent=i; btn.className='btn'+(i===page?' active':''); btn.onclick=()=>renderPage(i); pagination.appendChild(btn); }
+      if(page<pages){ const n=document.createElement('button'); n.textContent='»'; n.className='btn'; n.onclick=()=>renderPage(page+1); pagination.appendChild(n); }
+    }
+
+    function playItem(item){
+      const href=item.dataset.href;
+      const thumb=item.dataset.thumb;
+      const title=item.dataset.title;
+      const src=bigVideo.querySelector('source');
+      src.src = href;
+      bigVideo.poster = thumb;
+      bigVideo.load();
+      bigVideo.play();
+      currentTitle.textContent = 'Titre : ' + title;
+    }
+
+    items.forEach(it => it.addEventListener('click',()=>playItem(it)));
+    renderPage(1);
+
+    // Thème sombre
+    const toggleBtn = document.getElementById('themeToggle');
+    const body = document.body;
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') { body.classList.add('dark-mode'); }
+
+    toggleBtn.addEventListener('click', () => {
+      body.classList.toggle('dark-mode');
+      localStorage.setItem('theme', body.classList.contains('dark-mode') ? 'dark' : 'light');
+    });
+  </script>
+</body>
+</html>

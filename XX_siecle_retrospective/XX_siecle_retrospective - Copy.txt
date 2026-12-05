@@ -1,0 +1,45 @@
+<!-- XXe Siècle - Rétrospective -->
+<div class="video-item" data-href="videos/XX_siecle_retrospective_1900_à_1914.mp4" data-thumb="videos/XX_siecle_retrospective_1900_à_1914.jpg" data-title="XX siècle rétrospective 1900 à 1914">
+  <img class="thumb" src="videos/XX_siecle_retrospective_1900_à_1914.jpg" alt="Miniature">
+  <div class="video-title">XX siècle rétrospective 1900 à 1914</div>
+</div>
+
+<div class="video-item" data-href="videos/XX_siecle_retrospective_1914_à_1918.mp4" data-thumb="videos/XX_siecle_retrospective_1914_à_1918.jpg" data-title="XX siècle rétrospective 1914 à 1918">
+  <img class="thumb" src="videos/XX_siecle_retrospective_1914_à_1918.jpg" alt="Miniature">
+  <div class="video-title">XX siècle rétrospective 1914 à 1918</div>
+</div>
+
+<div class="video-item" data-href="videos/XX_siecle_retrospective_1918_à_1928.mp4" data-thumb="videos/XX_siecle_retrospective_1918_à_1928.jpg" data-title="XX siècle rétrospective 1918 à 1928">
+  <img class="thumb" src="videos/XX_siecle_retrospective_1918_à_1928.jpg" alt="Miniature">
+  <div class="video-title">XX siècle rétrospective 1918 à 1928</div>
+</div>
+
+<div class="video-item" data-href="videos/XX_siecle_retrospective_1928_à_1939.mp4" data-thumb="videos/XX_siecle_retrospective_1928_à_1939.jpg" data-title="XX siècle rétrospective 1928 à 1939">
+  <img class="thumb" src="videos/XX_siecle_retrospective_1928_à_1939.jpg" alt="Miniature">
+  <div class="video-title">XX siècle rétrospective 1928 à 1939</div>
+</div>
+
+<div class="video-item" data-href="videos/XX_siecle_retrospective_1939_à_1945.mkv" data-thumb="videos/XX_siecle_retrospective_1939_à_1945.jpg" data-title="XX siècle rétrospective 1939 à 1945">
+  <img class="thumb" src="videos/XX_siecle_retrospective_1939_à_1945.jpg" alt="Miniature">
+  <div class="video-title">XX siècle rétrospective 1939 à 1945</div>
+</div>
+
+<div class="video-item" data-href="videos/XX_siecle_retrospective_1945_à_1958.mkv" data-thumb="videos/XX_siecle_retrospective_1945_à_1958.jpg" data-title="XX siècle rétrospective 1945 à 1958">
+  <img class="thumb" src="videos/XX_siecle_retrospective_1945_à_1958.jpg" alt="Miniature">
+  <div class="video-title">XX siècle rétrospective 1945 à 1958</div>
+</div>
+
+<div class="video-item" data-href="videos/XX_siecle_retrospective_1958_à_1968.mkv" data-thumb="videos/XX_siecle_retrospective_1958_à_1968.jpg" data-title="XX siècle rétrospective 1958 à 1968">
+  <img class="thumb" src="videos/XX_siecle_retrospective_1958_à_1968.jpg" alt="Miniature">
+  <div class="video-title">XX siècle rétrospective 1958 à 1968</div>
+</div>
+
+<div class="video-item" data-href="videos/XX_siecle_retrospective_resume.mkv" data-thumb="videos/XX_siecle_retrospective_resume.jpg" data-title="XX siècle rétrospective - Résumé">
+  <img class="thumb" src="videos/XX_siecle_retrospective_resume.jpg" alt="Miniature">
+  <div class="video-title">XX siècle rétrospective - Résumé</div>
+</div>
+
+<div class="video-item" data-href="videos/Rare_Recordings_of_Slaves_From_The_1800s.mp4" data-thumb="videos/Rare_Recordings_of_Slaves_From_The_1800s.jpg" data-title="Rare Recordings of Slaves From The 1800s">
+  <img class="thumb" src="videos/Rare_Recordings_of_Slaves_From_The_1800s.jpg" alt="Miniature">
+  <div class="video-title">Rare Recordings of Slaves From The 1800s</div>
+</div>

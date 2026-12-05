@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Vies d'autrefois — Collection vidéo</title>
+  <meta name="description" content="Présentation responsive d'une collection de vidéos 'vie d'ancien temps'.">
+  <style>
+    :root {
+      --accent: #8b5e3c;
+      --muted: #f4efe8;
+      --gold: #c59a5a;
+      --radius: 14px;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background-image: url('https://www.transparenttextures.com/patterns/aged-paper.png');
+      background-color: #f8f1e0;
+      background-repeat: repeat;
+      background-attachment: fixed;
+      color: #2b221b;
+    }
+
+    #themeToggle {
+      border: none;
+      background: var(--accent);
+      color: white;
+      padding: 0.4rem 0.8rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      transition: background 0.3s;
+    }
+    #themeToggle:hover {
+      background: var(--gold);
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(90deg,#fff,var(--muted));
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .brand h1 {
+      margin:0;
+      font-size:1.5rem;
+      color: var(--accent);
+    }
+    nav a {
+      margin-left:1rem;
+      text-decoration:none;
+      color:#2b221b;
+      font-weight:bold;
+    }
+    nav a:hover { color: var(--accent); }
+
+    main {
+      max-width: 1200px;
+      margin: 1rem auto;
+      padding: 1rem;
+    }
+    .player-card {
+      background:white;
+      border-radius: var(--radius);
+      padding:1rem;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+      margin-bottom:1.5rem;
+    }
+
+    /* Lecteur principal corrigé */
+    .big-player {
+      width:100%;
+      aspect-ratio:16/9;
+      background:#000;
+      border-radius:10px;
+      overflow:hidden; /* Empêche tout dépassement */
+      position: relative;
+    }
+    .big-player video {
+      width:100%;
+      height:100%;
+      object-fit: contain; /* Affiche toute l'image sans couper */
+      border-radius:10px;
+      background:#000;
+    }
+
+    .grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+      gap:1rem;
+    }
+    .video-item {
+      background:#fff;
+      border-radius:8px;
+      padding:0.5rem;
+      box-shadow:0 2px 6px rgba(0,0,0,0.1);
+      display:flex;
+      flex-direction:column;
+      cursor:pointer;
+    }
+    .thumb {
+      width:100%;
+      border-radius:6px;
+    }
+    .video-title {
+      text-align:center;
+      font-size:0.9rem;
+      margin-top:0.4rem;
+    }
+    footer {
+      text-align:center;
+      padding:1rem;
+      background:var(--muted);
+      margin-top:2rem;
+    }
+    .pagination {
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      margin-top:1rem;
+      gap:0.5rem;
+    }
+    .btn {
+      padding:0.4rem 0.8rem;
+      border:none;
+      border-radius:6px;
+      cursor:pointer;
+      background:var(--accent);
+      color:white;
+    }
+    .btn.active { background: var(--gold); }
+
+    /* Voile doré translucide */
+    body::before {
+      content:"";
+      position:fixed;
+      inset:0;
+      background:linear-gradient(180deg, rgba(197,154,90,0.25), rgba(139,94,60,0.25));
+      pointer-events:none;
+      z-index:0;
+    }
+    main, header, footer { position: relative; z-index:1; }
+
+    /* Mode sombre automatique */
+    @media (prefers-color-scheme: dark) {
+      body { background-color:#1e1b17; color:#e8e2d4; }
+      body::before { background: radial-gradient(circle at 50% 30%, rgba(60,80,120,0.35), rgba(15,15,20,0.8)); }
+      header, footer { background: linear-gradient(180deg, rgba(40,40,50,0.85), rgba(20,20,25,0.85)); color:#f2e6d2; box-shadow:0 4px 14px rgba(0,0,0,0.4); }
+      nav a { color:#d6c6a8; }
+      nav a:hover { color:#f5e3b2; }
+      .video-item { background: rgba(255,255,255,0.08); box-shadow:0 2px 6px rgba(0,0,0,0.4); color:#f0e8d8; }
+      .player-card { background: rgba(255,255,255,0.05); color:#f0e8d8; }
+    }
+
+    /* Mode sombre manuel */
+    body.dark-mode {
+      background-color:#1e1b17;
+      color:#e8e2d4;
+    }
+    body.dark-mode::before {
+      background: radial-gradient(circle at 50% 30%, rgba(60,80,120,0.35), rgba(15,15,20,0.8));
+    }
+    body.dark-mode header, body.dark-mode footer {
+      background: linear-gradient(180deg, rgba(40,40,50,0.85), rgba(20,20,25,0.85));
+      color:#f2e6d2;
+      box-shadow:0 4px 14px rgba(0,0,0,0.4);
+    }
+    body.dark-mode nav a { color:#d6c6a8; }
+    body.dark-mode nav a:hover { color:#f5e3b2; }
+    body.dark-mode .video-item { background: rgba(255,255,255,0.08); box-shadow:0 2px 6px rgba(0,0,0,0.4); color:#f0e8d8; }
+    body.dark-mode .player-card { background: rgba(255,255,255,0.05); color:#f0e8d8; }
+  </style>
+
+    <link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+    <link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+    <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+    <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><h1>Vies d'autrefois</h1></div>
+    <nav>
+      <a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html">Retour a l'accueil du site</a>
+      <a href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index_des_videos_ancienne.html">Index des vidéos ancienne</a>
+
+    </nav>
+    <button id="themeToggle" class="btn">🌞 / 🌜</button>
+  </header>
+
+  <main>
+    <!-- Lecteur principal -->
+    <section class="player-card">
+      <h2>Lecteur principal</h2>
+      <div class="big-player">
+        <video id="bigVideo" controls poster="videos/1920s_Footage_of_All-Black_Town_of_Boley_Oklahoma_Restored.jpg">
+          <source src="videos/1920s_Footage_of_All-Black_Town_of_Boley_Oklahoma_Restored.mp4" type="video/mp4">
+          Votre navigateur ne prend pas en charge la lecture vidéo.
+        </video>
+      </div>
+      <div id="currentTitle" style="margin-top:0.5rem;font-weight:bold;">
+        Titre : A few techniques; how I restore black and white video before colorization
+      </div>
+    </section>
+
+    <!-- Grille des miniatures -->
+    <section>
+      <div class="grid" id="grid">
+        <!-- Exemple d'une vidéo -->
+        <div class="video-item" data-href="videos/1920s_Footage_of_All-Black_Town_of_Boley_Oklahoma_Restored.mp4" data-thumb="videos/1920s_Footage_of_All-Black_Town_of_Boley_Oklahoma_Restored.jpg" data-title="1920s Footage of All-Black Town of Boley Oklahoma Restored">
+          <img class="thumb" src="videos/1920s_Footage_of_All-Black_Town_of_Boley_Oklahoma_Restored.jpg" alt="Miniature">
+          <div class="video-title">1920s Footage of All-Black Town of Boley Oklahoma Restored</div>
+        </div>
+        <!-- ... ajouter toutes vos autres vidéos ici ... -->
+		
+		
+
+
+<div class="video-item" data-href="videos/1926_Restored_Footage_of_Tulsa,_Oklahoma_showing_the_Tulsa.mp4" data-thumb="videos/1926_Restored_Footage_of_Tulsa,_Oklahoma_showing_the_Tulsa.jpg" data-title="1926 Restored Footage of Tulsa, Oklahoma showing the Tulsa">
+  <img class="thumb" src="videos/1926_Restored_Footage_of_Tulsa,_Oklahoma_showing_the_Tulsa.jpg" alt="Miniature">
+  <div class="video-title">1926 Restored Footage of Tulsa, Oklahoma showing the Tulsa</div>
+</div>
+
+<div class="video-item" data-href="videos/1930s_New_York_City_Restored.mp4" data-thumb="videos/1930s_New_York_City_Restored.jpg" data-title="1930s New York City Restored">
+  <img class="thumb" src="videos/1930s_New_York_City_Restored.jpg" alt="Miniature">
+  <div class="video-title">1930s New York City Restored</div>
+</div>
+
+<div class="video-item" data-href="videos/A_Windy_Day_in_New_York_City_in_1903_Restored_Footage.mp4" data-thumb="videos/A_Windy_Day_in_New_York_City_in_1903_Restored_Footage.jpg" data-title="A Windy Day in New York City in 1903 Restored Footage">
+  <img class="thumb" src="videos/A_Windy_Day_in_New_York_City_in_1903_Restored_Footage.jpg" alt="Miniature">
+  <div class="video-title">A Windy Day in New York City in 1903 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Abraham_Lincoln_in_Color_Colorization_Timelapse.mp4" data-thumb="videos/Abraham_Lincoln_in_Color_Colorization_Timelapse.jpg" data-title="Abraham Lincoln in Color Colorization Timelapse">
+  <img class="thumb" src="videos/Abraham_Lincoln_in_Color_Colorization_Timelapse.jpg" alt="Miniature">
+  <div class="video-title">Abraham Lincoln in Color Colorization Timelapse</div>
+</div>
+
+<div class="video-item" data-href="videos/Abraham_Lincoln_Through_the_Years.mp4" data-thumb="videos/Abraham_Lincoln_Through_the_Years.jpg" data-title="Abraham Lincoln Through the Years">
+  <img class="thumb" src="videos/Abraham_Lincoln_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Abraham Lincoln Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Aerial_view_of_Hollywood_in_the_1930s_Restored_Footage.mp4" data-thumb="videos/Aerial_view_of_Hollywood_in_the_1930s_Restored_Footage.jpg" data-title="Aerial view of Hollywood in the 1930s Restored Footage">
+  <img class="thumb" src="videos/Aerial_view_of_Hollywood_in_the_1930s_Restored_Footage.jpg" alt="Miniature">
+  <div class="video-title">Aerial view of Hollywood in the 1930s Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Albert_Einstein_Through_the_Years.mp4" data-thumb="videos/Albert_Einstein_Through_the_Years.jpg" data-title="Albert Einstein Through the Years">
+  <img class="thumb" src="videos/Albert_Einstein_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Albert Einstein Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Albert_Einstein_was_asked_to_be_President_of_Israel.mp4" data-thumb="videos/Albert_Einstein_was_asked_to_be_President_of_Israel.jpg" data-title="Albert Einstein was asked to be President of Israel">
+  <img class="thumb" src="videos/Albert_Einstein_was_asked_to_be_President_of_Israel.jpg" alt="Miniature">
+  <div class="video-title">Albert Einstein was asked to be President of Israel</div>
+</div>
+
+<div class="video-item" data-href="videos/Anne_Frank_in_Color_Colorization_Timelapse.mp4" data-thumb="videos/Anne_Frank_in_Color_Colorization_Timelapse.jpg" data-title="Anne Frank in Color Colorization Timelapse">
+  <img class="thumb" src="videos/Anne_Frank_in_Color_Colorization_Timelapse.jpg" alt="Miniature">
+  <div class="video-title">Anne Frank in Color Colorization Timelapse</div>
+</div>
+
+<div class="video-item" data-href="videos/British_World_War_I_Soldier_in_Color_Colorization_Timelapse.mp4" data-thumb="videos/British_World_War_I_Soldier_in_Color_Colorization_Timelapse.jpg" data-title="British World War I Soldier in Color Colorization Timelapse">
+  <img class="thumb" src="videos/British_World_War_I_Soldier_in_Color_Colorization_Timelapse.jpg" alt="Miniature">
+  <div class="video-title">British World War I Soldier in Color Colorization Timelapse</div>
+</div>
+
+<div class="video-item" data-href="videos/Charlie_Chaplin_Through_the_Years.mp4" data-thumb="videos/Charlie_Chaplin_Through_the_Years.jpg" data-title="Charlie Chaplin Through the Years">
+  <img class="thumb" src="videos/Charlie_Chaplin_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Charlie Chaplin Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Construction_of_a_New_York_City_Skyscraper_in_1906_Restored_Footage.mp4" data-thumb="videos/Construction_of_a_New_York_City_Skyscraper_in_1906_Restored_Footage.jpg" data-title="Construction of a New York City Skyscraper in 1906 Restored Footage">
+  <img class="thumb" src="videos/Construction_of_a_New_York_City_Skyscraper_in_1906_Restored_Footage.jpg" alt="Miniature">
+  <div class="video-title">Construction of a New York City Skyscraper in 1906 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Cousins_At_War_King_George_V_Kaiser_Wilhelm_II_and_Tsar_Nicholas_II.mp4" data-thumb="videos/Cousins_At_War_King_George_V_Kaiser_Wilhelm_II_and_Tsar_Nicholas_II.jpg" data-title="Cousins At War King George V Kaiser Wilhelm II and Tsar Nicholas II">
+  <img class="thumb" src="videos/Cousins_At_War_King_George_V_Kaiser_Wilhelm_II_and_Tsar_Nicholas_II.jpg" alt="Miniature">
+  <div class="video-title">Cousins At War King George V Kaiser Wilhelm II and Tsar Nicholas II</div>
+</div>
+
+<div class="video-item" data-href="videos/Denmark_in_1902_Restored_Footage.mp4" data-thumb="videos/Denmark_in_1902_Restored_Footage.jpg" data-title="Denmark in 1902 Restored Footage">
+  <img class="thumb" src="videos/Denmark_in_1902_Restored_Footage.jpg" alt="Miniature">
+  <div class="video-title">Denmark in 1902 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Did_you_know_“Hello”_as_a_telephone_greeting_was_first_suggested_by_Thomas_Edison.mp4" data-thumb="videos/Did_you_know_“Hello”_as_a_telephone_greeting_was_first_suggested_by_Thomas_Edison.jpg" data-title="Did you know “Hello” as a telephone greeting was first suggested by Thomas Edison">
+  <img class="thumb" src="videos/Did_you_know_“Hello”_as_a_telephone_greeting_was_first_suggested_by_Thomas_Edison.jpg" alt="Miniature">
+  <div class="video-title">Did you know “Hello” as a telephone greeting was first suggested by Thomas Edison</div>
+</div>
+
+<div class="video-item" data-href="videos/Driving_through_New_York_City_in_1911.mp4" data-thumb="videos/Driving_through_New_York_City_in_1911.jpg" data-title="Driving through New York City in 1911">
+  <img class="thumb" src="videos/Driving_through_New_York_City_in_1911.jpg" alt="Miniature">
+  <div class="video-title">Driving through New York City in 1911</div>
+</div>
+
+<div class="video-item" data-href="videos/Elvis_Presley_Through_the_Years.mp4" data-thumb="videos/Elvis_Presley_Through_the_Years.jpg" data-title="Elvis Presley Through the Years">
+  <img class="thumb" src="videos/Elvis_Presley_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Elvis Presley Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Eubie_Blake_performs_on_the_Piano_in_1923_Restored_Footage.mp4" data-thumb="videos/Eubie_Blake_performs_on_the_Piano_in_1923_Restored_Footage.jpg" data-title="Eubie Blake performs on the Piano in 1923 Restored Footage">
+  <img class="thumb" src="videos/Eubie_Blake_performs_on_the_Piano_in_1923_Restored_Footage.jpg" alt="Miniature">
+  <div class="video-title">Eubie Blake performs on the Piano in 1923 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Fidel_Castro_Through_the_Years.mp4" data-thumb="videos/Fidel_Castro_Through_the_Years.jpg" data-title="Fidel Castro Through the Years">
+  <img class="thumb" src="videos/Fidel_Castro_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Fidel Castro Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Franklin_D_Roosevelt_Through_The_Years.mp4" data-thumb="videos/Franklin_D_Roosevelt_Through_The_Years.jpg" data-title="Franklin D Roosevelt Through The Years">
+  <img class="thumb" src="videos/Franklin_D_Roosevelt_Through_The_Years.jpg" alt="Miniature">
+  <div class="video-title">Franklin D Roosevelt Through The Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Freddie_Mercury_Through_the_Years.mp4" data-thumb="videos/Freddie_Mercury_Through_the_Years.jpg" data-title="Freddie Mercury Through the Years">
+  <img class="thumb" src="videos/Freddie_Mercury_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Freddie Mercury Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Harriet_Tubman_Through_the_Years.mp4" data-thumb="videos/Harriet_Tubman_Through_the_Years.jpg" data-title="Harriet Tubman Through the Years">
+  <img class="thumb" src="videos/Harriet_Tubman_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Harriet Tubman Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Harry_Truman_Through_the_Years.mp4" data-thumb="videos/Harry_Truman_Through_the_Years.jpg" data-title="Harry Truman Through the Years">
+  <img class="thumb" src="videos/Harry_Truman_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Harry Truman Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Interesting_Historical_Photos_You_Have_to_See_Part_1_Japanese_Samurai_in_Egypt.mp4" data-thumb="videos/Interesting_Historical_Photos_You_Have_to_See_Part_1_Japanese_Samurai_in_Egypt.jpg" data-title="Interesting Historical Photos You Have to See Part 1 Japanese Samurai in Egypt">
+  <img class="thumb" src="videos/Interesting_Historical_Photos_You_Have_to_See_Part_1_Japanese_Samurai_in_Egypt.jpg" alt="Miniature">
+  <div class="video-title">Interesting Historical Photos You Have to See Part 1 Japanese Samurai in Egypt</div>
+</div>
+
+<div class="video-item" data-href="videos/Interesting_Historical_Photos_You_Have_to_See_Part_2_Statue_of_Liberty_in_Paris_in_1878.mp4" data-thumb="videos/Interesting_Historical_Photos_You_Have_to_See_Part_2_Statue_of_Liberty_in_Paris_in_1878.jpg" data-title="Interesting Historical Photos You Have to See Part 2 Statue of Liberty in Paris in 1878">
+  <img class="thumb" src="videos/Interesting_Historical_Photos_You_Have_to_See_Part_2_Statue_of_Liberty_in_Paris_in_1878.jpg" alt="Miniature">
+  <div class="video-title">Interesting Historical Photos You Have to See Part 2 Statue of Liberty in Paris in 1878</div>
+</div>
+
+<div class="video-item" data-href="videos/Interesting_Historical_Photos_You_Have_to_See_Part_3_Military_Dog_Sergeant_Stubby.mp4" data-thumb="videos/Interesting_Historical_Photos_You_Have_to_See_Part_3_Military_Dog_Sergeant_Stubby.jpg" data-title="Interesting Historical Photos You Have to See Part 3 Military Dog Sergeant Stubby">
+  <img class="thumb" src="videos/Interesting_Historical_Photos_You_Have_to_See_Part_3_Military_Dog_Sergeant_Stubby.jpg" alt="Miniature">
+  <div class="video-title">Interesting Historical Photos You Have to See Part 3 Military Dog Sergeant Stubby</div>
+</div>
+
+<div class="video-item" data-href="videos/Interesting_Historical_Photos_You_Have_to_See_Part_4_Emmeline_Pankhurst_Arrested.mp4" data-thumb="videos/Interesting_Historical_Photos_You_Have_to_See_Part_4_Emmeline_Pankhurst_Arrested.jpg" data-title="Interesting Historical Photos You Have to See Part 4 Emmeline Pankhurst Arrested">
+  <img class="thumb" src="videos/Interesting_Historical_Photos_You_Have_to_See_Part_4_Emmeline_Pankhurst_Arrested.jpg" alt="Miniature">
+  <div class="video-title">Interesting Historical Photos You Have to See Part 4 Emmeline Pankhurst Arrested</div>
+</div>
+
+<div class="video-item" data-href="videos/Interesting_Historical_Photos_You_Have_to_See_Part_5_Neil_Armstrong_After_the_Moonwalk.mp4" data-thumb="videos/Interesting_Historical_Photos_You_Have_to_See_Part_5_Neil_Armstrong_After_the_Moonwalk.jpg" data-title="Interesting Historical Photos You Have to See Part 5 Neil Armstrong After the Moonwalk">
+  <img class="thumb" src="videos/Interesting_Historical_Photos_You_Have_to_See_Part_5_Neil_Armstrong_After_the_Moonwalk.jpg" alt="Miniature">
+  <div class="video-title">Interesting Historical Photos You Have to See Part 5 Neil Armstrong After the Moonwalk</div>
+</div>
+
+<div class="video-item" data-href="videos/J_Robert_Oppenheimer_Through_the_Years.mp4" data-thumb="videos/J_Robert_Oppenheimer_Through_the_Years.jpg" data-title="J Robert Oppenheimer Through the Years">
+  <img class="thumb" src="videos/J_Robert_Oppenheimer_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">J Robert Oppenheimer Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Japan_in_the_1940s_Restored_and_Colorized.mp4" data-thumb="videos/Japan_in_the_1940s_Restored_and_Colorized.jpg" data-title="Japan in the 1940s Restored and Colorized">
+  <img class="thumb" src="videos/Japan_in_the_1940s_Restored_and_Colorized.jpg" alt="Miniature">
+  <div class="video-title">Japan in the 1940s Restored and Colorized</div>
+</div>
+
+<div class="video-item" data-href="videos/John_F_Kennedy_Through_the_Years.mp4" data-thumb="videos/John_F_Kennedy_Through_the_Years.jpg" data-title="John F Kennedy Through the Years">
+  <img class="thumb" src="videos/John_F_Kennedy_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">John F Kennedy Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/King_Edward_VII_in_Color_Colorization_Timelapse.mp4" data-thumb="videos/King_Edward_VII_in_Color_Colorization_Timelapse.jpg" data-title="King Edward VII in Color Colorization Timelapse">
+  <img class="thumb" src="videos/King_Edward_VII_in_Color_Colorization_Timelapse.jpg" alt="Miniature">
+  <div class="video-title">King Edward VII in Color Colorization Timelapse</div>
+</div>
+
+<div class="video-item" data-href="videos/Legendary_Bodybuilder_Eugen_Sandow_in_1894_Restored_and_Colorized.mp4" data-thumb="videos/Legendary_Bodybuilder_Eugen_Sandow_in_1894_Restored_and_Colorized.jpg" data-title="Legendary Bodybuilder Eugen Sandow in 1894 Restored and Colorized">
+  <img class="thumb" src="videos/Legendary_Bodybuilder_Eugen_Sandow_in_1894_Restored_and_Colorized.jpg" alt="Miniature">
+  <div class="video-title">Legendary Bodybuilder Eugen Sandow in 1894 Restored and Colorized</div>
+</div>
+
+<div class="video-item" data-href="videos/Marilyn_Monroe_Through_the_Years.mp4" data-thumb="videos/Marilyn_Monroe_Through_the_Years.jpg" data-title="Marilyn Monroe Through the Years">
+  <img class="thumb" src="videos/Marilyn_Monroe_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Marilyn Monroe Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Martin_Luther_King_Jr_in_Color_Colorization_Timelapse.mp4" data-thumb="videos/Martin_Luther_King_Jr_in_Color_Colorization_Timelapse.jpg" data-title="Martin Luther King Jr in Color Colorization Timelapse">
+  <img class="thumb" src="videos/Martin_Luther_King_Jr_in_Color_Colorization_Timelapse.jpg" alt="Miniature">
+  <div class="video-title">Martin Luther King Jr in Color Colorization Timelapse</div>
+</div>
+
+<div class="video-item" data-href="videos/Martin_Luther_King_Through_the_Years.mp4" data-thumb="videos/Martin_Luther_King_Through_the_Years.jpg" data-title="Martin Luther King Through the Years">
+  <img class="thumb" src="videos/Martin_Luther_King_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Martin Luther King Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Nelson_Mandela_Through_the_Years.mp4" data-thumb="videos/Nelson_Mandela_Through_the_Years.jpg" data-title="Nelson Mandela Through the Years">
+  <img class="thumb" src="videos/Nelson_Mandela_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Nelson Mandela Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/New_York_City_in_1902_Restored_Old_Footage.mp4" data-thumb="videos/New_York_City_in_1902_Restored_Old_Footage.jpg" data-title="New York City in 1902 Restored Old Footage">
+  <img class="thumb" src="videos/New_York_City_in_1902_Restored_Old_Footage.jpg" alt="Miniature">
+  <div class="video-title">New York City in 1902 Restored Old Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/New_York_City_in_1911_-_Restored_Footage.mp4" data-thumb="videos/New_York_City_in_1911_-_Restored_Footage.jpg" data-title="New York City in 1911 - Restored Footage">
+  <img class="thumb" src="videos/New_York_City_in_1911_-_Restored_Footage.jpg" alt="Miniature">
+  <div class="video-title">New York City in 1911 - Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/New_York_City_in_1911_Restored_Footage(1).mp4" data-thumb="videos/New_York_City_in_1911_Restored_Footage(1).jpg" data-title="New York City in 1911 Restored Footage (1)">
+  <img class="thumb" src="videos/New_York_City_in_1911_Restored_Footage(1).jpg" alt="Miniature">
+  <div class="video-title">New York City in 1911 Restored Footage (1)</div>
+</div>
+
+<div class="video-item" data-href="videos/New_York_City_in_1911_Restored_Footage.mp4" data-thumb="videos/New_York_City_in_1911_Restored_Footage.jpg" data-title="New York City in 1911 Restored Footage">
+  <img class="thumb" src="videos/New_York_City_in_1911_Restored_Footage.jpg" alt="Miniature">
+  <div class="video-title">New York City in 1911 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Nicholas_II_in_Color_Colorization_Timelapse.mp4" data-thumb="videos/Nicholas_II_in_Color_Colorization_Timelapse.jpg" data-title="Nicholas II in Color Colorization Timelapse">
+  <img class="thumb" src="videos/Nicholas_II_in_Color_Colorization_Timelapse.jpg" alt="Miniature">
+  <div class="video-title">Nicholas II in Color Colorization Timelapse</div>
+</div>
+
+<div class="video-item" data-href="videos/Nikola_Tesla_in_Color_Colorization_Timelapse.mp4" data-thumb="videos/Nikola_Tesla_in_Color_Colorization_Timelapse.jpg" data-title="Nikola Tesla in Color Colorization Timelapse">
+  <img class="thumb" src="videos/Nikola_Tesla_in_Color_Colorization_Timelapse.jpg" alt="Miniature">
+  <div class="video-title">Nikola Tesla in Color Colorization Timelapse</div>
+</div>
+
+<div class="video-item" data-href="videos/Nikola_Tesla_Through_the_Years.mp4" data-thumb="videos/Nikola_Tesla_Through_the_Years.jpg" data-title="Nikola Tesla Through the Years">
+  <img class="thumb" src="videos/Nikola_Tesla_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Nikola Tesla Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Paul_McCartney_Through_the_Years.mp4" data-thumb="videos/Paul_McCartney_Through_the_Years.jpg" data-title="Paul McCartney Through the Years">
+  <img class="thumb" src="videos/Paul_McCartney_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Paul McCartney Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/People_around_London_in_1918_Restored_Footage.mp4" data-thumb="videos/People_around_London_in_1918_Restored_Footage.jpg" data-title="People around London in 1918 Restored Footage">
+  <img class="thumb" src="videos/People_around_London_in_1918_Restored_Footage.jpg" alt="Miniature">
+  <div class="video-title">People around London in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/People_outside_a_Soup_Kitchen_in_Prague_1919_Restored_Footage.mp4" data-thumb="videos/People_outside_a_Soup_Kitchen_in_Prague_1919_Restored_Footage.jpg" data-title="People outside a Soup Kitchen in Prague 1919 Restored Footage">
+  <img class="thumb" src="videos/People_outside_a_Soup_Kitchen_in_Prague_1919_Restored_Footage.jpg" alt="Miniature">
+  <div class="video-title">People outside a Soup Kitchen in Prague 1919 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Punjab_in_1925_Restored_Footage.mp4" data-thumb="videos/Punjab_in_1925_Restored_Footage.jpg" data-title="Punjab in 1925 Restored Footage">
+  <img class="thumb" src="videos/Punjab_in_1925_Restored_Footage.jpg" alt="Miniature">
+  <div class="video-title">Punjab in 1925 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Queen_Elizabeth_II_Through_the_Years.mp4" data-thumb="videos/Queen_Elizabeth_II_Through_the_Years.jpg" data-title="Queen Elizabeth II Through the Years">
+  <img class="thumb" src="videos/Queen_Elizabeth_II_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Queen Elizabeth II Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Rare_Duke_of_Wellington_Photo_in_Color_Colorization_Timelapse.mp4" data-thumb="videos/Rare_Duke_of_Wellington_Photo_in_Color_Colorization_Timelapse.jpg" data-title="Rare Duke of Wellington Photo in Color Colorization Timelapse">
+  <img class="thumb" src="videos/Rare_Duke_of_Wellington_Photo_in_Color_Colorization_Timelapse.jpg" alt="Miniature">
+  <div class="video-title">Rare Duke of Wellington Photo in Color Colorization Timelapse</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_from_1901_of_Victorian_people_in_North_Shields_England.mp4" data-thumb="videos/Restored_footage_from_1901_of_Victorian_people_in_North_Shields_England.jpg" data-title="Restored footage from 1901 of Victorian people in North Shields England">
+  <img class="thumb" src="videos/Restored_footage_from_1901_of_Victorian_people_in_North_Shields_England.jpg" alt="Miniature">
+  <div class="video-title">Restored footage from 1901 of Victorian people in North Shields England</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_Footage_from_1901_Rotherham_England_Police_walk_past_a_group_of_children.mp4" data-thumb="videos/Restored_Footage_from_1901_Rotherham_England_Police_walk_past_a_group_of_children.jpg" data-title="Restored Footage from 1901 Rotherham England Police walk past a group of children">
+  <img class="thumb" src="videos/Restored_Footage_from_1901_Rotherham_England_Police_walk_past_a_group_of_children.jpg" alt="Miniature">
+  <div class="video-title">Restored Footage from 1901 Rotherham England Police walk past a group of children</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_a_New_York_Fish_Market_in_1903.mp4" data-thumb="videos/Restored_footage_of_a_New_York_Fish_Market_in_1903.jpg" data-title="Restored footage of a New York Fish Market in 1903">
+  <img class="thumb" src="videos/Restored_footage_of_a_New_York_Fish_Market_in_1903.jpg" alt="Miniature">
+  <div class="video-title">Restored footage of a New York Fish Market in 1903</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_Immigrants_arriving_at_Ellis_Island_in_1903_Arriving_in_the_US.mp4" data-thumb="videos/Restored_footage_of_Immigrants_arriving_at_Ellis_Island_in_1903_Arriving_in_the_US.jpg" data-title="Restored footage of Immigrants arriving at Ellis Island in 1903 Arriving in the US">
+  <img class="thumb" src="videos/Restored_footage_of_Immigrants_arriving_at_Ellis_Island_in_1903_Arriving_in_the_US.jpg" alt="Miniature">
+  <div class="video-title">Restored footage of Immigrants arriving at Ellis Island in 1903 Arriving in the US</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_New_York_City_in_1911_A_busy_street_in_New_York_City.mp4" data-thumb="videos/Restored_footage_of_New_York_City_in_1911_A_busy_street_in_New_York_City.jpg" data-title="Restored footage of New York City in 1911 A busy street in New York City">
+  <img class="thumb" src="videos/Restored_footage_of_New_York_City_in_1911_A_busy_street_in_New_York_City.jpg" alt="Miniature">
+  <div class="video-title">Restored footage of New York City in 1911 A busy street in New York City</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_Footage_of_New_York_City_in_1911_Boats_departing_from_the_harbor.mp4" data-thumb="videos/Restored_Footage_of_New_York_City_in_1911_Boats_departing_from_the_harbor.jpg" data-title="Restored Footage of New York City in 1911 Boats departing from the harbor">
+  <img class="thumb" src="videos/Restored_Footage_of_New_York_City_in_1911_Boats_departing_from_the_harbor.jpg" alt="Miniature">
+  <div class="video-title">Restored Footage of New York City in 1911 Boats departing from the harbor</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_Footage_of_New_York_City_in_1911_Vehicles_and_pedestrians_pass_by_the_Flatiron_building.mp4" data-thumb="videos/Restored_Footage_of_New_York_City_in_1911_Vehicles_and_pedestrians_pass_by_the_Flatiron_building.jpg" data-title="Restored Footage of New York City in 1911 Vehicles and pedestrians pass by the Flatiron building">
+  <img class="thumb" src="videos/Restored_Footage_of_New_York_City_in_1911_Vehicles_and_pedestrians_pass_by_the_Flatiron_building.jpg" alt="Miniature">
+  <div class="video-title">Restored Footage of New York City in 1911 Vehicles and pedestrians pass by the Flatiron building</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_New_York_City_in_1911_View_from_the_Flatiron_Building.mp4" data-thumb="videos/Restored_footage_of_New_York_City_in_1911_View_from_the_Flatiron_Building.jpg" data-title="Restored footage of New York City in 1911 View from the Flatiron Building">
+  <img class="thumb" src="videos/Restored_footage_of_New_York_City_in_1911_View_from_the_Flatiron_Building.jpg" alt="Miniature">
+  <div class="video-title">Restored footage of New York City in 1911 View from the Flatiron Building</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_New_York_City_in_1911_Walking_along_Brooklyn_Bridge.mp4" data-thumb="videos/Restored_footage_of_New_York_City_in_1911_Walking_along_Brooklyn_Bridge.jpg" data-title="Restored footage of New York City in 1911 Walking along Brooklyn Bridge">
+  <img class="thumb" src="videos/Restored_footage_of_New_York_City_in_1911_Walking_along_Brooklyn_Bridge.jpg" alt="Miniature">
+  <div class="video-title">Restored footage of New York City in 1911 Walking along Brooklyn Bridge</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_racing_in_the_1940s.mp4" data-thumb="videos/Restored_footage_of_racing_in_the_1940s.jpg" data-title="Restored footage of racing in the 1940s">
+  <img class="thumb" src="videos/Restored_footage_of_racing_in_the_1940s.jpg" alt="Miniature">
+  <div class="video-title">Restored footage of racing in the 1940s</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_San_Francisco_Chinatown_in_1944_Pedestrians_walking_down_a_sidewalk.mp4" data-thumb="videos/Restored_footage_of_San_Francisco_Chinatown_in_1944_Pedestrians_walking_down_a_sidewalk.jpg" data-title="Restored footage of San Francisco Chinatown in 1944 Pedestrians walking down a sidewalk">
+  <img class="thumb" src="videos/Restored_footage_of_San_Francisco_Chinatown_in_1944_Pedestrians_walking_down_a_sidewalk.jpg" alt="Miniature">
+  <div class="video-title">Restored footage of San Francisco Chinatown in 1944 Pedestrians walking down a sidewalk</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_San_Francisco_in_1906_Traveling_down_Market_Street_before_the_earthquake.mp4" data-thumb="videos/Restored_footage_of_San_Francisco_in_1906_Traveling_down_Market_Street_before_the_earthquake.jpg" data-title="Restored footage of San Francisco in 1906 Traveling down Market Street before the earthquake">
+  <img class="thumb" src="videos/Restored_footage_of_San_Francisco_in_1906_Traveling_down_Market_Street_before_the_earthquake.jpg" alt="Miniature">
+  <div class="video-title">Restored footage of San Francisco in 1906 Traveling down Market Street before the earthquake</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_San_Francisco_in_1906_Traveling_down_Market_Street_in_a_horse-drawn_carriage.mp4" data-thumb="videos/Restored_footage_of_San_Francisco_in_1906_Traveling_down_Market_Street_in_a_horse-drawn_carriage.jpg" data-title="Restored footage of San Francisco in 1906 Traveling down Market Street in a horse-drawn carriage">
+  <img class="thumb" src="videos/Restored_footage_of_San_Francisco_in_1906_Traveling_down_Market_Street_in_a_horse-drawn_carriage.jpg" alt="Miniature">
+  <div class="video-title">Restored footage of San Francisco in 1906 Traveling down Market Street in a horse-drawn carriage</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_Wigan_in_1902_Man_spraying_onlookers_with_a_hose.mp4" data-thumb="videos/Restored_footage_of_Wigan_in_1902_Man_spraying_onlookers_with_a_hose.jpg" data-title="Restored footage of Wigan in 1902 Man spraying onlookers with a hose">
+  <img class="thumb" src="videos/Restored_footage_of_Wigan_in_1902_Man_spraying_onlookers_with_a_hose.jpg" alt="Miniature">
+  <div class="video-title">Restored footage of Wigan in 1902 Man spraying onlookers with a hose</div>
+</div>
+
+<div class="video-item" data-href="videos/Running_Sprint_Race_in_1902_Restored_Footage.mp4" data-thumb="videos/Running_Sprint_Race_in_1902_Restored_Footage.jpg" data-title="Running Sprint Race in 1902 Restored Footage">
+  <img class="thumb" src="videos/Running_Sprint_Race_in_1902_Restored_Footage.jpg" alt="Miniature">
+  <div class="video-title">Running Sprint Race in 1902 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Skyscraper_Workers_on_a_Crane_in_1906_Restored_Footage.mp4" data-thumb="videos/Skyscraper_Workers_on_a_Crane_in_1906_Restored_Footage.jpg" data-title="Skyscraper Workers on a Crane in 1906 Restored Footage">
+  <img class="thumb" src="videos/Skyscraper_Workers_on_a_Crane_in_1906_Restored_Footage.jpg" alt="Miniature">
+  <div class="video-title">Skyscraper Workers on a Crane in 1906 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Skyscrapers_of_New_York_City_in_1903_Restored_and_Colorized.mp4" data-thumb="videos/Skyscrapers_of_New_York_City_in_1903_Restored_and_Colorized.jpg" data-title="Skyscrapers of New York City in 1903 Restored and Colorized">
+  <img class="thumb" src="videos/Skyscrapers_of_New_York_City_in_1903_Restored_and_Colorized.jpg" alt="Miniature">
+  <div class="video-title">Skyscrapers of New York City in 1903 Restored and Colorized</div>
+</div>
+
+<div class="video-item" data-href="videos/Surfing_on_Waikiki_Beach_Hawaii_in_1924_Restored_Footage.mp4" data-thumb="videos/Surfing_on_Waikiki_Beach_Hawaii_in_1924_Restored_Footage.jpg" data-title="Surfing on Waikiki Beach Hawaii in 1924 Restored Footage">
+  <img class="thumb" src="videos/Surfing_on_Waikiki_Beach_Hawaii_in_1924_Restored_Footage.jpg" alt="Miniature">
+  <div class="video-title">Surfing on Waikiki Beach Hawaii in 1924 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Teddy_Roosevelt_Through_the_Years.mp4" data-thumb="videos/Teddy_Roosevelt_Through_the_Years.jpg" data-title="Teddy Roosevelt Through the Years">
+  <img class="thumb" src="videos/Teddy_Roosevelt_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Teddy Roosevelt Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/The_First_Boxing_Match_Ever_Filmed.mp4" data-thumb="videos/The_First_Boxing_Match_Ever_Filmed.jpg" data-title="The First Boxing Match Ever Filmed">
+  <img class="thumb" src="videos/The_First_Boxing_Match_Ever_Filmed.jpg" alt="Miniature">
+  <div class="video-title">The First Boxing Match Ever Filmed</div>
+</div>
+
+<div class="video-item" data-href="videos/The_First_Ever_Photograph_of_a_Person.mp4" data-thumb="videos/The_First_Ever_Photograph_of_a_Person.jpg" data-title="The First Ever Photograph of a Person">
+  <img class="thumb" src="videos/The_First_Ever_Photograph_of_a_Person.jpg" alt="Miniature">
+  <div class="video-title">The First Ever Photograph of a Person</div>
+</div>
+
+<div class="video-item" data-href="videos/The_First_US_President_to_be_Photographed.mp4" data-thumb="videos/The_First_US_President_to_be_Photographed.jpg" data-title="The First US President to be Photographed">
+  <img class="thumb" src="videos/The_First_US_President_to_be_Photographed.jpg" alt="Miniature">
+  <div class="video-title">The First US President to be Photographed</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Last_Living_Veteran_of_the_American_Revolutionary_War.mp4" data-thumb="videos/The_Last_Living_Veteran_of_the_American_Revolutionary_War.jpg" data-title="The Last Living Veteran of the American Revolutionary War">
+  <img class="thumb" src="videos/The_Last_Living_Veteran_of_the_American_Revolutionary_War.jpg" alt="Miniature">
+  <div class="video-title">The Last Living Veteran of the American Revolutionary War</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Last_Photo_of_Ulysses_S_Grant.mp4" data-thumb="videos/The_Last_Photo_of_Ulysses_S_Grant.jpg" data-title="The Last Photo of Ulysses S Grant">
+  <img class="thumb" src="videos/The_Last_Photo_of_Ulysses_S_Grant.jpg" alt="Miniature">
+  <div class="video-title">The Last Photo of Ulysses S Grant</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Last_Photograph_of_Nikola_Tesla.mp4" data-thumb="videos/The_Last_Photograph_of_Nikola_Tesla.jpg" data-title="The Last Photograph of Nikola Tesla">
+  <img class="thumb" src="videos/The_Last_Photograph_of_Nikola_Tesla.jpg" alt="Miniature">
+  <div class="video-title">The Last Photograph of Nikola Tesla</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Last_Photograph_of_President_Franklin_D_Roosevelt.mp4" data-thumb="videos/The_Last_Photograph_of_President_Franklin_D_Roosevelt.jpg" data-title="The Last Photograph of President Franklin D Roosevelt">
+  <img class="thumb" src="videos/The_Last_Photograph_of_President_Franklin_D_Roosevelt.jpg" alt="Miniature">
+  <div class="video-title">The Last Photograph of President Franklin D Roosevelt</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Last_Photograph_of_Vladimir_Lenin.mp4" data-thumb="videos/The_Last_Photograph_of_Vladimir_Lenin.jpg" data-title="The Last Photograph of Vladimir Lenin">
+  <img class="thumb" src="videos/The_Last_Photograph_of_Vladimir_Lenin.jpg" alt="Miniature">
+  <div class="video-title">The Last Photograph of Vladimir Lenin</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Most_Expensive_War_in_History.mp4" data-thumb="videos/The_Most_Expensive_War_in_History.jpg" data-title="The Most Expensive War in History">
+  <img class="thumb" src="videos/The_Most_Expensive_War_in_History.jpg" alt="Miniature">
+  <div class="video-title">The Most Expensive War in History</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Oldest_Native_American_to_Ever_Live_137-year-old_White_Wolf_Chief_John_Smith.mp4" data-thumb="videos/The_Oldest_Native_American_to_Ever_Live_137-year-old_White_Wolf_Chief_John_Smith.jpg" data-title="The Oldest Native American to Ever Live 137-year-old White Wolf Chief John Smith">
+  <img class="thumb" src="videos/The_Oldest_Native_American_to_Ever_Live_137-year-old_White_Wolf_Chief_John_Smith.jpg" alt="Miniature">
+  <div class="video-title">The Oldest Native American to Ever Live 137-year-old White Wolf Chief John Smith</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Shortest_President_of_the_United_States.mp4" data-thumb="videos/The_Shortest_President_of_the_United_States.jpg" data-title="The Shortest President of the United States">
+  <img class="thumb" src="videos/The_Shortest_President_of_the_United_States.jpg" alt="Miniature">
+  <div class="video-title">The Shortest President of the United States</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Story_of_Adam_Link_Last_Veterans_of_the_American_Revolutionary_War.mp4" data-thumb="videos/The_Story_of_Adam_Link_Last_Veterans_of_the_American_Revolutionary_War.jpg" data-title="The Story of Adam Link Last Veterans of the American Revolutionary War">
+  <img class="thumb" src="videos/The_Story_of_Adam_Link_Last_Veterans_of_the_American_Revolutionary_War.jpg" alt="Miniature">
+  <div class="video-title">The Story of Adam Link Last Veterans of the American Revolutionary War</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Story_of_Alexander_Millener_Last_Veterans_of_the_American_Revolutionary_War.mp4" data-thumb="videos/The_Story_of_Alexander_Millener_Last_Veterans_of_the_American_Revolutionary_War.jpg" data-title="The Story of Alexander Millener Last Veterans of the American Revolutionary War">
+  <img class="thumb" src="videos/The_Story_of_Alexander_Millener_Last_Veterans_of_the_American_Revolutionary_War.jpg" alt="Miniature">
+  <div class="video-title">The Story of Alexander Millener Last Veterans of the American Revolutionary War</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Story_of_Daniel_Waldo_Last_Veterans_of_the_American_Revolutionary_War.mp4" data-thumb="videos/The_Story_of_Daniel_Waldo_Last_Veterans_of_the_American_Revolutionary_War.jpg" data-title="The Story of Daniel Waldo Last Veterans of the American Revolutionary War">
+  <img class="thumb" src="videos/The_Story_of_Daniel_Waldo_Last_Veterans_of_the_American_Revolutionary_War.jpg" alt="Miniature">
+  <div class="video-title">The Story of Daniel Waldo Last Veterans of the American Revolutionary War</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Tallest_Person_to_Ever_Live_8ft_11in_Robert_Wadlow.mp4" data-thumb="videos/The_Tallest_Person_to_Ever_Live_8ft_11in_Robert_Wadlow.jpg" data-title="The Tallest Person to Ever Live 8ft 11in Robert Wadlow">
+  <img class="thumb" src="videos/The_Tallest_Person_to_Ever_Live_8ft_11in_Robert_Wadlow.jpg" alt="Miniature">
+  <div class="video-title">The Tallest Person to Ever Live 8ft 11in Robert Wadlow</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Tallest_Soldier_to_fight_in_World_War_2.mp4" data-thumb="videos/The_Tallest_Soldier_to_fight_in_World_War_2.jpg" data-title="The Tallest Soldier to fight in World War 2">
+  <img class="thumb" src="videos/The_Tallest_Soldier_to_fight_in_World_War_2.jpg" alt="Miniature">
+  <div class="video-title">The Tallest Soldier to fight in World War 2</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Tallest_US_President_in_History.mp4" data-thumb="videos/The_Tallest_US_President_in_History.jpg" data-title="The Tallest US President in History">
+  <img class="thumb" src="videos/The_Tallest_US_President_in_History.jpg" alt="Miniature">
+  <div class="video-title">The Tallest US President in History</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Youngest_British_Soldier_in_World_War_I.mp4" data-thumb="videos/The_Youngest_British_Soldier_in_World_War_I.jpg" data-title="The Youngest British Soldier in World War I">
+  <img class="thumb" src="videos/The_Youngest_British_Soldier_in_World_War_I.jpg" alt="Miniature">
+  <div class="video-title">The Youngest British Soldier in World War I</div>
+</div>
+
+<div class="video-item" data-href="videos/Thomas_Edison_Through_the_Years.mp4" data-thumb="videos/Thomas_Edison_Through_the_Years.jpg" data-title="Thomas Edison Through the Years">
+  <img class="thumb" src="videos/Thomas_Edison_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Thomas Edison Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Tsar_Nicholas_II_Through_the_Years.mp4" data-thumb="videos/Tsar_Nicholas_II_Through_the_Years.jpg" data-title="Tsar Nicholas II Through the Years">
+  <img class="thumb" src="videos/Tsar_Nicholas_II_Through_the_Years.jpg" alt="Miniature">
+  <div class="video-title">Tsar Nicholas II Through the Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Vancouver_Canada_in_1907_Restored_Footage.mp4" data-thumb="videos/Vancouver_Canada_in_1907_Restored_Footage.jpg" data-title="Vancouver Canada in 1907 Restored Footage">
+  <img class="thumb" src="videos/Vancouver_Canada_in_1907_Restored_Footage.jpg" alt="Miniature">
+  <div class="video-title">Vancouver Canada in 1907 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Vincent_van_Gogh_in_Color_Colorization_Timelapse.mp4" data-thumb="videos/Vincent_van_Gogh_in_Color_Colorization_Timelapse.jpg" data-title="Vincent van Gogh in Color Colorization Timelapse">
+  <img class="thumb" src="videos/Vincent_van_Gogh_in_Color_Colorization_Timelapse.jpg" alt="Miniature">
+  <div class="video-title">Vincent van Gogh in Color Colorization Timelapse</div>
+</div>
+
+<div class="video-item" data-href="videos/What_was_the_first_selfie_in_history.mp4" data-thumb="videos/What_was_the_first_selfie_in_history.jpg" data-title="What was the first selfie in history">
+  <img class="thumb" src="videos/What_was_the_first_selfie_in_history.jpg" alt="Miniature">
+  <div class="video-title">What was the first selfie in history</div>
+</div>
+
+<div class="video-item" data-href="videos/What_was_the_first_selfie_in_history.mp4" data-thumb="videos/What_was_the_first_selfie_in_history.jpg" data-title="What was the first selfie in history">
+  <img class="thumb" src="videos/What_was_the_first_selfie_in_history.jpg" alt="Miniature">
+  <div class="video-title">What was the first selfie in history</div>
+</div>
+
+<div class="video-item" data-href="videos/Who_was_the_Shortest_President_in_World_History.mp4" data-thumb="videos/Who_was_the_Shortest_President_in_World_History.jpg" data-title="Who was the Shortest President in World History">
+  <img class="thumb" src="videos/Who_was_the_Shortest_President_in_World_History.jpg" alt="Miniature">
+  <div class="video-title">Who was the Shortest President in World History</div>
+</div>
+
+<div class="video-item" data-href="videos/Winston_Churchill_Through_The_Years.mp4" data-thumb="videos/Winston_Churchill_Through_The_Years.jpg" data-title="Winston Churchill Through The Years">
+  <img class="thumb" src="videos/Winston_Churchill_Through_The_Years.jpg" alt="Miniature">
+  <div class="video-title">Winston Churchill Through The Years</div>
+</div>
+
+<div class="video-item" data-href="videos/Young_John_F_Kennedy_in_Color_Colorization_Timelapse.mp4" data-thumb="videos/Young_John_F_Kennedy_in_Color_Colorization_Timelapse.jpg" data-title="Young John F Kennedy in Color Colorization Timelapse">
+  <img class="thumb" src="videos/Young_John_F_Kennedy_in_Color_Colorization_Timelapse.jpg" alt="Miniature">
+  <div class="video-title">Young John F Kennedy in Color Colorization Timelapse</div>
+</div>
+
+<div class="video-item" data-href="videos/Young_Pelé_in_Color_Restored_Footage.mp4" data-thumb="videos/Young_Pelé_in_Color_Restored_Footage.jpg" data-title="Young Pelé in Color Restored Footage">
+  <img class="thumb" src="videos/Young_Pelé_in_Color_Restored_Footage.jpg" alt="Miniature">
+  <div class="video-title">Young Pelé in Color Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Young_Stephen_Hawking_in_Color_Colorization_Timelapse.mp4" data-thumb="videos/Young_Stephen_Hawking_in_Color_Colorization_Timelapse.jpg" data-title="Young Stephen Hawking in Color Colorization Timelapse">
+  <img class="thumb" src="videos/Young_Stephen_Hawking_in_Color_Colorization_Timelapse.jpg" alt="Miniature">
+  <div class="video-title">Young Stephen Hawking in Color Colorization Timelapse</div>
+</div>
+
+<div class="video-item" data-href="videos/233_Years_in_15_Seconds_Every_US_President_(1st_to_46th)_in_Order.mp4" data-thumb="videos/233_Years_in_15_Seconds_Every_US_President_(1st_to_46th)_in_Order.jpg" data-title="233 Years in 15 Seconds Every US President (1st to 46th) in Order">
+  <img class="thumb" src="videos/233_Years_in_15_Seconds_Every_US_President_(1st_to_46th)_in_Order.jpg" alt="Miniature">
+  <div class="video-title">233 Years in 15 Seconds Every US President (1st to 46th) in Order</div>
+</div>
+
+<div class="video-item" data-href="videos/1901_Restored_Footage_of_Miners_leaving_Pendlebury_Colliery_after_a_shift_in_the_mines.mp4" data-thumb="videos/1901_Restored_Footage_of_Miners_leaving_Pendlebury_Colliery_after_a_shift_in_the_mines.jpg" data-title="1901 Restored Footage of Miners leaving Pendlebury Colliery after a shift in the mines">
+  <img class="thumb" src="videos/1901_Restored_Footage_of_Miners_leaving_Pendlebury_Colliery_after_a_shift_in_the_mines.jpg" alt="Miniature">
+  <div class="video-title">1901 Restored Footage of Miners leaving Pendlebury Colliery after a shift in the mines</div>
+</div>
+
+		
+		
+		
+		
+		
+      </div>
+      <div class="pagination" id="pagination"></div>
+    </section>
+  </main>
+
+  <footer>© Vies d'autrefois — Souvenirs en pellicule</footer>
+
+  <script>
+    // Pagination et lecture
+    const PER_PAGE = 10;
+    const grid = document.getElementById('grid');
+    const pagination = document.getElementById('pagination');
+    const bigVideo = document.getElementById('bigVideo');
+    const currentTitle = document.getElementById('currentTitle');
+    let items = [...grid.querySelectorAll('.video-item')];
+
+    function renderPage(page){
+      const pages = Math.ceil(items.length / PER_PAGE);
+      items.forEach(it => it.style.display = 'none');
+      const start = (page-1)*PER_PAGE;
+      items.slice(start,start+PER_PAGE).forEach(it => it.style.display='flex');
+      pagination.innerHTML='';
+      if(page>1){ const b=document.createElement('button'); b.textContent='«'; b.className='btn'; b.onclick=()=>renderPage(page-1); pagination.appendChild(b); }
+      for(let i=1;i<=pages;i++){ const btn=document.createElement('button'); btn.textContent=i; btn.className='btn'+(i===page?' active':''); btn.onclick=()=>renderPage(i); pagination.appendChild(btn); }
+      if(page<pages){ const n=document.createElement('button'); n.textContent='»'; n.className='btn'; n.onclick=()=>renderPage(page+1); pagination.appendChild(n); }
+    }
+
+    function playItem(item){
+      const href=item.dataset.href;
+      const thumb=item.dataset.thumb;
+      const title=item.dataset.title;
+      const src=bigVideo.querySelector('source');
+      src.src = href;
+      bigVideo.poster = thumb;
+      bigVideo.load();
+      bigVideo.play();
+      currentTitle.textContent = 'Titre : ' + title;
+    }
+
+    items.forEach(it => it.addEventListener('click',()=>playItem(it)));
+    renderPage(1);
+
+    // Thème sombre
+    const toggleBtn = document.getElementById('themeToggle');
+    const body = document.body;
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') { body.classList.add('dark-mode'); }
+
+    toggleBtn.addEventListener('click', () => {
+      body.classList.toggle('dark-mode');
+      localStorage.setItem('theme', body.classList.contains('dark-mode') ? 'dark' : 'light');
+    });
+  </script>
+</body>
+</html>

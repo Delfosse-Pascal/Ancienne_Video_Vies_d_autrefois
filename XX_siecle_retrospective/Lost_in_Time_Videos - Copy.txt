@@ -1,0 +1,125 @@
+<!-- Lost in Time - Vidéos -->
+<div class="video-item" data-href="videos/15_Historical_Photos_with_INSANE_Backstories.mp4" data-thumb="videos/15_Historical_Photos_with_INSANE_Backstories.jpg" data-title="15 Historical Photos with INSANE Backstories">
+  <img class="thumb" src="videos/15_Historical_Photos_with_INSANE_Backstories.jpg" alt="Miniature">
+  <div class="video-title">15 Historical Photos with INSANE Backstories</div>
+</div>
+
+<div class="video-item" data-href="videos/20_CRAZY_inventions_from_the_1900s.mp4" data-thumb="videos/20_CRAZY_inventions_from_the_1900s.jpg" data-title="20 CRAZY inventions from the 1900s">
+  <img class="thumb" src="videos/20_CRAZY_inventions_from_the_1900s.jpg" alt="Miniature">
+  <div class="video-title">20 CRAZY inventions from the 1900s</div>
+</div>
+
+<div class="video-item" data-href="videos/1910_Around_The_World_in_Color_60_fps_New_York,_London,_China,_India_.mp4" data-thumb="videos/1910_Around_The_World_in_Color_60_fps_New_York,_London,_China,_India_.jpg" data-title="1910 Around The World in Color 60 fps (New York, London, China, India)">
+  <img class="thumb" src="videos/1910_Around_The_World_in_Color_60_fps_New_York,_London,_China,_India_.jpg" alt="Miniature">
+  <div class="video-title">1910 Around The World in Color 60 fps (New York, London, China, India)</div>
+</div>
+
+<div class="video-item" data-href="videos/Around_The_World_in_1900_Colorized_60fps_India,_London,_New_York,_China_.mp4" data-thumb="videos/Around_The_World_in_1900_Colorized_60fps_India,_London,_New_York,_China_.jpg" data-title="Around The World in 1900 Colorized 60fps (India, London, New York, China)">
+  <img class="thumb" src="videos/Around_The_World_in_1900_Colorized_60fps_India,_London,_New_York,_China_.jpg" alt="Miniature">
+  <div class="video-title">Around The World in 1900 Colorized 60fps (India, London, New York, China)</div>
+</div>
+
+<div class="video-item" data-href="videos/Buster_Keaton's_Craziest_Stunts_and_Scenes_in_Color_4K.mp4" data-thumb="videos/Buster_Keaton's_Craziest_Stunts_and_Scenes_in_Color_4K.jpg" data-title="Buster Keaton's Craziest Stunts and Scenes in Color 4K">
+  <img class="thumb" src="videos/Buster_Keaton's_Craziest_Stunts_and_Scenes_in_Color_4K.jpg" alt="Miniature">
+  <div class="video-title">Buster Keaton's Craziest Stunts and Scenes in Color 4K</div>
+</div>
+
+<div class="video-item" data-href="videos/NEW_YORK_CITY_1945__Upscaled_Colorized.mp4" data-thumb="videos/NEW_YORK_CITY_1945__Upscaled_Colorized.jpg" data-title="NEW YORK CITY 1945 – Upscaled & Colorized">
+  <img class="thumb" src="videos/NEW_YORK_CITY_1945__Upscaled_Colorized.jpg" alt="Miniature">
+  <div class="video-title">NEW YORK CITY 1945 – Upscaled & Colorized</div>
+</div>
+
+<div class="video-item" data-href="videos/New_York_City_in_1911_in_4K_Colorized_and_Upscaled.mp4" data-thumb="videos/New_York_City_in_1911_in_4K_Colorized_and_Upscaled.jpg" data-title="New York City in 1911 in 4K – Colorized and Upscaled">
+  <img class="thumb" src="videos/New_York_City_in_1911_in_4K_Colorized_and_Upscaled.jpg" alt="Miniature">
+  <div class="video-title">New York City in 1911 in 4K – Colorized and Upscaled</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Advanced_Tech_of_The_Roman_Empire.mp4" data-thumb="videos/The_Advanced_Tech_of_The_Roman_Empire.jpg" data-title="The Advanced Tech of The Roman Empire">
+  <img class="thumb" src="videos/The_Advanced_Tech_of_The_Roman_Empire.jpg" alt="Miniature">
+  <div class="video-title">The Advanced Tech of The Roman Empire</div>
+</div>
+
+<div class="video-item" data-href="videos/The_GENIUS_Ghost_Army_That_Fooled_Hitler.mp4" data-thumb="videos/The_GENIUS_Ghost_Army_That_Fooled_Hitler.jpg" data-title="The GENIUS Ghost Army That Fooled Hitler">
+  <img class="thumb" src="videos/The_GENIUS_Ghost_Army_That_Fooled_Hitler.jpg" alt="Miniature">
+  <div class="video-title">The GENIUS Ghost Army That Fooled Hitler</div>
+</div>
+
+<div class="video-item" data-href="videos/The_Genius_Tricks_Behind_1920s_Movie_Stunts.mp4" data-thumb="videos/The_Genius_Tricks_Behind_1920s_Movie_Stunts.jpg" data-title="The Genius Tricks Behind 1920s Movie Stunts">
+  <img class="thumb" src="videos/The_Genius_Tricks_Behind_1920s_Movie_Stunts.jpg" alt="Miniature">
+  <div class="video-title">The Genius Tricks Behind 1920s Movie Stunts</div>
+</div>
+
+<div class="video-item" data-href="videos/3_Times_The_World_Almost_Ended.mp4" data-thumb="videos/3_Times_The_World_Almost_Ended.jpg" data-title="3 Times The World Almost Ended">
+  <img class="thumb" src="videos/3_Times_The_World_Almost_Ended.jpg" alt="Miniature">
+  <div class="video-title">3 Times The World Almost Ended</div>
+</div>
+
+<div class="video-item" data-href="videos/15_Historical_Photos_with_CREEPY_backstories.mp4" data-thumb="videos/15_Historical_Photos_with_CREEPY_backstories.jpg" data-title="15 Historical Photos with CREEPY Backstories">
+  <img class="thumb" src="videos/15_Historical_Photos_with_CREEPY_backstories.jpg" alt="Miniature">
+  <div class="video-title">15 Historical Photos with CREEPY Backstories</div>
+</div>
+
+<div class="video-item" data-href="videos/15_Historical_Photos_With_INCREDIBLE_Backstories.mp4" data-thumb="videos/15_Historical_Photos_With_INCREDIBLE_Backstories.jpg" data-title="15 Historical Photos With INCREDIBLE Backstories">
+  <img class="thumb" src="videos/15_Historical_Photos_With_INCREDIBLE_Backstories.jpg" alt="Miniature">
+  <div class="video-title">15 Historical Photos With INCREDIBLE Backstories</div>
+</div>
+<!-- Vidéos 4K 60 FPS - Rétrospective et Exploration -->
+<div class="video-item" data-href="videos/4k_60_fps_San_Francisco_a_Trip_down_Market_Street_April_14_1906.mp4" data-thumb="videos/4k_60_fps_San_Francisco_a_Trip_down_Market_Street_April_14_1906.jpg" data-title="4K 60fps – San Francisco: A Trip down Market Street (April 14, 1906)">
+  <img class="thumb" src="videos/4k_60_fps_San_Francisco_a_Trip_down_Market_Street_April_14_1906.jpg" alt="Miniature">
+  <div class="video-title">4K 60fps – San Francisco: A Trip down Market Street (April 14, 1906)</div>
+</div>
+
+<div class="video-item" data-href="videos/60_fps__A_Trip_Through_Paris_France_in_late_1890s__Un_voyage_à_travers_Paris_1890.mp4" data-thumb="videos/60_fps__A_Trip_Through_Paris_France_in_late_1890s__Un_voyage_à_travers_Paris_1890.jpg" data-title="60fps – A Trip Through Paris, France in the late 1890s (Un voyage à travers Paris)">
+  <img class="thumb" src="videos/60_fps__A_Trip_Through_Paris_France_in_late_1890s__Un_voyage_à_travers_Paris_1890.jpg" alt="Miniature">
+  <div class="video-title">60fps – A Trip Through Paris, France in the late 1890s (Un voyage à travers Paris)</div>
+</div>
+
+<div class="video-item" data-href="videos/60_fps_Laborers_in_Victorian_England_1901.mp4" data-thumb="videos/60_fps_Laborers_in_Victorian_England_1901.jpg" data-title="60fps – Laborers in Victorian England (1901)">
+  <img class="thumb" src="videos/60_fps_Laborers_in_Victorian_England_1901.jpg" alt="Miniature">
+  <div class="video-title">60fps – Laborers in Victorian England (1901)</div>
+</div>
+
+<div class="video-item" data-href="videos/60_fps_Moscow_Tverskaya_Street_in_1896.mp4" data-thumb="videos/60_fps_Moscow_Tverskaya_Street_in_1896.jpg" data-title="60fps – Moscow: Tverskaya Street in 1896">
+  <img class="thumb" src="videos/60_fps_Moscow_Tverskaya_Street_in_1896.jpg" alt="Miniature">
+  <div class="video-title">60fps – Moscow: Tverskaya Street in 1896</div>
+</div>
+
+<div class="video-item" data-href="videos/60_fps_The_Flying_Train_Germany_1902.mp4" data-thumb="videos/60_fps_The_Flying_Train_Germany_1902.jpg" data-title="60fps – The Flying Train (Germany, 1902)">
+  <img class="thumb" src="videos/60_fps_The_Flying_Train_Germany_1902.jpg" alt="Miniature">
+  <div class="video-title">60fps – The Flying Train (Germany, 1902)</div>
+</div>
+
+<div class="video-item" data-href="videos/60_fps_The_oldest_recorded_video_Roundhay_Garden_Scene”_England1888.mp4" data-thumb="videos/60_fps_The_oldest_recorded_video_Roundhay_Garden_Scene”_England1888.jpg" data-title="60fps – The Oldest Recorded Video: Roundhay Garden Scene (England, 1888)">
+  <img class="thumb" src="videos/60_fps_The_oldest_recorded_video_Roundhay_Garden_Scene”_England1888.jpg" alt="Miniature">
+  <div class="video-title">60fps – The Oldest Recorded Video: Roundhay Garden Scene (England, 1888)</div>
+</div>
+
+<div class="video-item" data-href="videos/AI_stuff_Enhance_any_video_online_or_create_an_AI_portrait_for_free.mp4" data-thumb="videos/AI_stuff_Enhance_any_video_online_or_create_an_AI_portrait_for_free.jpg" data-title="AI Stuff – Enhance any video online or create an AI portrait for free">
+  <img class="thumb" src="videos/AI_stuff_Enhance_any_video_online_or_create_an_AI_portrait_for_free.jpg" alt="Miniature">
+  <div class="video-title">AI Stuff – Enhance any video online or create an AI portrait for free</div>
+</div>
+
+<div class="video-item" data-href="videos/AI_stuff_Top-7_world-famous_portraits_transformed_into_living_human_beings.mp4" data-thumb="videos/AI_stuff_Top-7_world-famous_portraits_transformed_into_living_human_beings.jpg" data-title="AI Stuff – Top 7 World-Famous Portraits Transformed into Living Human Beings">
+  <img class="thumb" src="videos/AI_stuff_Top-7_world-famous_portraits_transformed_into_living_human_beings.jpg" alt="Miniature">
+  <div class="video-title">AI Stuff – Top 7 World-Famous Portraits Transformed into Living Human Beings</div>
+</div>
+
+<div class="video-item" data-href="videos/AS11-40-5903HR_6_helmet_upscale.mp4" data-thumb="videos/AS11-40-5903HR_6_helmet_upscale.jpg" data-title="AS11-40-5903HR #6 Helmet Upscale – Apollo Mission">
+  <img class="thumb" src="videos/AS11-40-5903HR_6_helmet_upscale.jpg" alt="Miniature">
+  <div class="video-title">AS11-40-5903HR #6 Helmet Upscale – Apollo Mission</div>
+</div>
+
+<div class="video-item" data-href="videos/4k_60_fps_A_Trip_Through_New_York_City_in_1911.mp4" data-thumb="videos/4k_60_fps_A_Trip_Through_New_York_City_in_1911.jpg" data-title="4K 60fps – A Trip Through New York City in 1911">
+  <img class="thumb" src="videos/4k_60_fps_A_Trip_Through_New_York_City_in_1911.jpg" alt="Miniature">
+  <div class="video-title">4K 60fps – A Trip Through New York City in 1911</div>
+</div>
+
+<div class="video-item" data-href="videos/4k_60_fps_Apollo_16_Lunar_Rover_Grand_Prix_(1972_April_21_Moon).mp4" data-thumb="videos/4k_60_fps_Apollo_16_Lunar_Rover_Grand_Prix_(1972_April_21_Moon).jpg" data-title="4K 60fps – Apollo 16 Lunar Rover Grand Prix (April 21, 1972 – Moon)">
+  <img class="thumb" src="videos/4k_60_fps_Apollo_16_Lunar_Rover_Grand_Prix_(1972_April_21_Moon).jpg" alt="Miniature">
+  <div class="video-title">4K 60fps – Apollo 16 Lunar Rover Grand Prix (April 21, 1972 – Moon)</div>
+</div>
+
+<div class="video-item" data-href="videos/4K_60_fps_Mars_Perseverance_Descent_with_artificial_sound_added_18_Feb_2021.mp4" data-thumb="videos/4K_60_fps_Mars_Perseverance_Descent_with_artificial_sound_added_18_Feb_2021.jpg" data-title="4K 60fps – Mars Perseverance Descent (18 Feb 2021, with artificial sound)">
+  <img class="thumb" src="videos/4K_60_fps_Mars_Perseverance_Descent_with_artificial_sound_added_18_Feb_2021.jpg" alt="Miniature">
+  <div class="video-title">4K 60fps – Mars Perseverance Descent (18 Feb 2021, with artificial sound)</div>
+</div>

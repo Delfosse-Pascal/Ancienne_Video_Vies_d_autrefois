@@ -1,0 +1,60 @@
+<!-- Vidéos 4K 60 FPS - Rétrospective et Exploration -->
+<div class="video-item" data-href="videos/4k_60_fps_San_Francisco_a_Trip_down_Market_Street_April_14_1906.mp4" data-thumb="videos/4k_60_fps_San_Francisco_a_Trip_down_Market_Street_April_14_1906.jpg" data-title="4K 60fps – San Francisco: A Trip down Market Street (April 14, 1906)">
+  <img class="thumb" src="videos/4k_60_fps_San_Francisco_a_Trip_down_Market_Street_April_14_1906.jpg" alt="Miniature">
+  <div class="video-title">4K 60fps – San Francisco: A Trip down Market Street (April 14, 1906)</div>
+</div>
+
+<div class="video-item" data-href="videos/60_fps__A_Trip_Through_Paris_France_in_late_1890s__Un_voyage_à_travers_Paris_1890.mp4" data-thumb="videos/60_fps__A_Trip_Through_Paris_France_in_late_1890s__Un_voyage_à_travers_Paris_1890.jpg" data-title="60fps – A Trip Through Paris, France in the late 1890s (Un voyage à travers Paris)">
+  <img class="thumb" src="videos/60_fps__A_Trip_Through_Paris_France_in_late_1890s__Un_voyage_à_travers_Paris_1890.jpg" alt="Miniature">
+  <div class="video-title">60fps – A Trip Through Paris, France in the late 1890s (Un voyage à travers Paris)</div>
+</div>
+
+<div class="video-item" data-href="videos/60_fps_Laborers_in_Victorian_England_1901.mp4" data-thumb="videos/60_fps_Laborers_in_Victorian_England_1901.jpg" data-title="60fps – Laborers in Victorian England (1901)">
+  <img class="thumb" src="videos/60_fps_Laborers_in_Victorian_England_1901.jpg" alt="Miniature">
+  <div class="video-title">60fps – Laborers in Victorian England (1901)</div>
+</div>
+
+<div class="video-item" data-href="videos/60_fps_Moscow_Tverskaya_Street_in_1896.mp4" data-thumb="videos/60_fps_Moscow_Tverskaya_Street_in_1896.jpg" data-title="60fps – Moscow: Tverskaya Street in 1896">
+  <img class="thumb" src="videos/60_fps_Moscow_Tverskaya_Street_in_1896.jpg" alt="Miniature">
+  <div class="video-title">60fps – Moscow: Tverskaya Street in 1896</div>
+</div>
+
+<div class="video-item" data-href="videos/60_fps_The_Flying_Train_Germany_1902.mp4" data-thumb="videos/60_fps_The_Flying_Train_Germany_1902.jpg" data-title="60fps – The Flying Train (Germany, 1902)">
+  <img class="thumb" src="videos/60_fps_The_Flying_Train_Germany_1902.jpg" alt="Miniature">
+  <div class="video-title">60fps – The Flying Train (Germany, 1902)</div>
+</div>
+
+<div class="video-item" data-href="videos/60_fps_The_oldest_recorded_video_Roundhay_Garden_Scene”_England1888.mp4" data-thumb="videos/60_fps_The_oldest_recorded_video_Roundhay_Garden_Scene”_England1888.jpg" data-title="60fps – The Oldest Recorded Video: Roundhay Garden Scene (England, 1888)">
+  <img class="thumb" src="videos/60_fps_The_oldest_recorded_video_Roundhay_Garden_Scene”_England1888.jpg" alt="Miniature">
+  <div class="video-title">60fps – The Oldest Recorded Video: Roundhay Garden Scene (England, 1888)</div>
+</div>
+
+<div class="video-item" data-href="videos/AI_stuff_Enhance_any_video_online_or_create_an_AI_portrait_for_free.mp4" data-thumb="videos/AI_stuff_Enhance_any_video_online_or_create_an_AI_portrait_for_free.jpg" data-title="AI Stuff – Enhance any video online or create an AI portrait for free">
+  <img class="thumb" src="videos/AI_stuff_Enhance_any_video_online_or_create_an_AI_portrait_for_free.jpg" alt="Miniature">
+  <div class="video-title">AI Stuff – Enhance any video online or create an AI portrait for free</div>
+</div>
+
+<div class="video-item" data-href="videos/AI_stuff_Top-7_world-famous_portraits_transformed_into_living_human_beings.mp4" data-thumb="videos/AI_stuff_Top-7_world-famous_portraits_transformed_into_living_human_beings.jpg" data-title="AI Stuff – Top 7 World-Famous Portraits Transformed into Living Human Beings">
+  <img class="thumb" src="videos/AI_stuff_Top-7_world-famous_portraits_transformed_into_living_human_beings.jpg" alt="Miniature">
+  <div class="video-title">AI Stuff – Top 7 World-Famous Portraits Transformed into Living Human Beings</div>
+</div>
+
+<div class="video-item" data-href="videos/AS11-40-5903HR_6_helmet_upscale.mp4" data-thumb="videos/AS11-40-5903HR_6_helmet_upscale.jpg" data-title="AS11-40-5903HR #6 Helmet Upscale – Apollo Mission">
+  <img class="thumb" src="videos/AS11-40-5903HR_6_helmet_upscale.jpg" alt="Miniature">
+  <div class="video-title">AS11-40-5903HR #6 Helmet Upscale – Apollo Mission</div>
+</div>
+
+<div class="video-item" data-href="videos/4k_60_fps_A_Trip_Through_New_York_City_in_1911.mp4" data-thumb="videos/4k_60_fps_A_Trip_Through_New_York_City_in_1911.jpg" data-title="4K 60fps – A Trip Through New York City in 1911">
+  <img class="thumb" src="videos/4k_60_fps_A_Trip_Through_New_York_City_in_1911.jpg" alt="Miniature">
+  <div class="video-title">4K 60fps – A Trip Through New York City in 1911</div>
+</div>
+
+<div class="video-item" data-href="videos/4k_60_fps_Apollo_16_Lunar_Rover_Grand_Prix_(1972_April_21_Moon).mp4" data-thumb="videos/4k_60_fps_Apollo_16_Lunar_Rover_Grand_Prix_(1972_April_21_Moon).jpg" data-title="4K 60fps – Apollo 16 Lunar Rover Grand Prix (April 21, 1972 – Moon)">
+  <img class="thumb" src="videos/4k_60_fps_Apollo_16_Lunar_Rover_Grand_Prix_(1972_April_21_Moon).jpg" alt="Miniature">
+  <div class="video-title">4K 60fps – Apollo 16 Lunar Rover Grand Prix (April 21, 1972 – Moon)</div>
+</div>
+
+<div class="video-item" data-href="videos/4K_60_fps_Mars_Perseverance_Descent_with_artificial_sound_added_18_Feb_2021.mp4" data-thumb="videos/4K_60_fps_Mars_Perseverance_Descent_with_artificial_sound_added_18_Feb_2021.jpg" data-title="4K 60fps – Mars Perseverance Descent (18 Feb 2021, with artificial sound)">
+  <img class="thumb" src="videos/4K_60_fps_Mars_Perseverance_Descent_with_artificial_sound_added_18_Feb_2021.jpg" alt="Miniature">
+  <div class="video-title">4K 60fps – Mars Perseverance Descent (18 Feb 2021, with artificial sound)</div>
+</div>

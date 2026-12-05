@@ -1,0 +1,70 @@
+
+<div class="video-item" data-href="videos/1_Abraham_Lincoln_Colorization_Timelapse_History_In_Color.mp4" data-thumb="videos/1_Abraham_Lincoln_Colorization_Timelapse_History_In_Color.jpg" data-title="Abraham Lincoln Colorization Timelapse - History In Color">
+  <img class="thumb" src="videos/1_Abraham_Lincoln_Colorization_Timelapse_History_In_Color.jpg" alt="Miniature">
+  <div class="video-title">Abraham Lincoln Colorization Timelapse - History In Color</div>
+</div>
+
+<div class="video-item" data-href="videos/2_Tsar_Nicholas_II_Colorization_Timelapse_History_In_Color.mp4" data-thumb="videos/2_Tsar_Nicholas_II_Colorization_Timelapse_History_In_Color.jpg" data-title="Tsar Nicholas II Colorization Timelapse - History In Color">
+  <img class="thumb" src="videos/2_Tsar_Nicholas_II_Colorization_Timelapse_History_In_Color.jpg" alt="Miniature">
+  <div class="video-title">Tsar Nicholas II Colorization Timelapse - History In Color</div>
+</div>
+
+<div class="video-item" data-href="videos/3_Colorization_of_an_old_Stephen_Hawking_Black_and_White_Photograph.mp4" data-thumb="videos/3_Colorization_of_an_old_Stephen_Hawking_Black_and_White_Photograph.jpg" data-title="Colorization of an old Stephen Hawking Black and White Photograph">
+  <img class="thumb" src="videos/3_Colorization_of_an_old_Stephen_Hawking_Black_and_White_Photograph.jpg" alt="Miniature">
+  <div class="video-title">Colorization of an old Stephen Hawking Black and White Photograph</div>
+</div>
+
+<div class="video-item" data-href="videos/4_Colorization_of_a_Black_and_White_Photograph_of_the_Apollo_11_Astronauts.mp4" data-thumb="videos/4_Colorization_of_a_Black_and_White_Photograph_of_the_Apollo_11_Astronauts.jpg" data-title="Colorization of a Black and White Photograph of the Apollo 11 Astronauts">
+  <img class="thumb" src="videos/4_Colorization_of_a_Black_and_White_Photograph_of_the_Apollo_11_Astronauts.jpg" alt="Miniature">
+  <div class="video-title">Colorization of a Black and White Photograph of the Apollo 11 Astronauts</div>
+</div>
+
+<div class="video-item" data-href="videos/5_Colorization_of_President_Abraham_Lincoln_Timelapse.mp4" data-thumb="videos/5_Colorization_of_President_Abraham_Lincoln_Timelapse.jpg" data-title="Colorization of President Abraham Lincoln Timelapse">
+  <img class="thumb" src="videos/5_Colorization_of_President_Abraham_Lincoln_Timelapse.jpg" alt="Miniature">
+  <div class="video-title">Colorization of President Abraham Lincoln Timelapse</div>
+</div>
+
+<div class="video-item" data-href="videos/6_Colorizing_an_Old_Photo_of_Nikola_Tesla.mp4" data-thumb="videos/6_Colorizing_an_Old_Photo_of_Nikola_Tesla.jpg" data-title="Colorizing an Old Photo of Nikola Tesla">
+  <img class="thumb" src="videos/6_Colorizing_an_Old_Photo_of_Nikola_Tesla.jpg" alt="Miniature">
+  <div class="video-title">Colorizing an Old Photo of Nikola Tesla</div>
+</div>
+
+<div class="video-item" data-href="videos/7_Photo_Colorization_of_Alan_Turing_Timelapse.mp4" data-thumb="videos/7_Photo_Colorization_of_Alan_Turing_Timelapse.jpg" data-title="Photo Colorization of Alan Turing Timelapse">
+  <img class="thumb" src="videos/7_Photo_Colorization_of_Alan_Turing_Timelapse.jpg" alt="Miniature">
+  <div class="video-title">Photo Colorization of Alan Turing Timelapse</div>
+</div>
+
+<div class="video-item" data-href="videos/8_The_Same_Soldier_Before_and_After_World_War_2.mp4" data-thumb="videos/8_The_Same_Soldier_Before_and_After_World_War_2.jpg" data-title="The Same Soldier Before and After World War 2">
+  <img class="thumb" src="videos/8_The_Same_Soldier_Before_and_After_World_War_2.jpg" alt="Miniature">
+  <div class="video-title">The Same Soldier Before and After World War 2</div>
+</div>
+
+<div class="video-item" data-href="videos/9_Colorizing_an_Old_Photo_of_a_World_War_1_British_Soldier.mp4" data-thumb="videos/9_Colorizing_an_Old_Photo_of_a_World_War_1_British_Soldier.jpg" data-title="Colorizing an Old Photo of a World War 1 British Soldier">
+  <img class="thumb" src="videos/9_Colorizing_an_Old_Photo_of_a_World_War_1_British_Soldier.jpg" alt="Miniature">
+  <div class="video-title">Colorizing an Old Photo of a World War 1 British Soldier</div>
+</div>
+
+<div class="video-item" data-href="videos/10_Albert_Einstein_Colorization_Timelapse.mp4" data-thumb="videos/10_Albert_Einstein_Colorization_Timelapse.jpg" data-title="Albert Einstein Colorization Timelapse">
+  <img class="thumb" src="videos/10_Albert_Einstein_Colorization_Timelapse.jpg" alt="Miniature">
+  <div class="video-title">Albert Einstein Colorization Timelapse</div>
+</div>
+
+<div class="video-item" data-href="videos/11_Rare_Photo_of_the_Duke_of_Wellington_Brought_to_Life_Through_Colorization.mp4" data-thumb="videos/11_Rare_Photo_of_the_Duke_of_Wellington_Brought_to_Life_Through_Colorization.jpg" data-title="Rare Photo of the Duke of Wellington Brought to Life Through Colorization">
+  <img class="thumb" src="videos/11_Rare_Photo_of_the_Duke_of_Wellington_Brought_to_Life_Through_Colorization.jpg" alt="Miniature">
+  <div class="video-title">Rare Photo of the Duke of Wellington Brought to Life Through Colorization</div>
+</div>
+
+<div class="video-item" data-href="videos/12_Rare_Photo_of_Vincent_Van_Gogh_Brought_to_Life_Through_Colorization.mp4" data-thumb="videos/12_Rare_Photo_of_Vincent_Van_Gogh_Brought_to_Life_Through_Colorization.jpg" data-title="Rare Photo of Vincent Van Gogh Brought to Life Through Colorization">
+  <img class="thumb" src="videos/12_Rare_Photo_of_Vincent_Van_Gogh_Brought_to_Life_Through_Colorization.jpg" alt="Miniature">
+  <div class="video-title">Rare Photo of Vincent Van Gogh Brought to Life Through Colorization</div>
+</div>
+
+<div class="video-item" data-href="videos/13_Old_Photo_of_Young_John_F_Kennedy_Brought_to_Life_Through_Colorization.mp4" data-thumb="videos/13_Old_Photo_of_Young_John_F_Kennedy_Brought_to_Life_Through_Colorization.jpg" data-title="Old Photo of Young John F. Kennedy Brought to Life Through Colorization">
+  <img class="thumb" src="videos/13_Old_Photo_of_Young_John_F_Kennedy_Brought_to_Life_Through_Colorization.jpg" alt="Miniature">
+  <div class="video-title">Old Photo of Young John F. Kennedy Brought to Life Through Colorization</div>
+</div>
+
+<div class="video-item" data-href="videos/14_Photo_of_Ulysses_S_Grant_Brought_to_Life_Through_the_Process_of_Colorization.mp4" data-thumb="videos/14_Photo_of_Ulysses_S_Grant_Brought_to_Life_Through_the_Process_of_Colorization.jpg" data-title="Photo of Ulysses S. Grant Brought to Life Through the Process of Colorization">
+  <img class="thumb" src="videos/14_Photo_of_Ulysses_S_Grant_Brought_to_Life_Through_the_Process_of_Colorization.jpg" alt="Miniature">
+  <div class="video-title">Photo of Ulysses S. Grant Brought to Life Through the Process of Colorization</div>
+</div>

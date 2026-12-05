@@ -1,0 +1,489 @@
+<div class="video-item" data-href="videos/A_Windy_Day_in_New_York_City_in_1903_Restored_Footage.mp4" data-thumb="videos/A_Windy_Day_in_New_York_City_in_1903_Restored_Footage.jpg" data-title="A Windy Day in New York City in 1903 Restored Footage">
+    <img class="thumb" src="videos/A_Windy_Day_in_New_York_City_in_1903_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">A Windy Day in New York City in 1903 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Albert_Einstein_in_1930_Restored_Footage.mp4" data-thumb="videos/Albert_Einstein_in_1930_Restored_Footage.jpg" data-title="Albert Einstein in 1930 Restored Footage">
+    <img class="thumb" src="videos/Albert_Einstein_in_1930_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Albert Einstein in 1930 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Amsterdam_in_1927_Restored_Footage.mp4" data-thumb="videos/Amsterdam_in_1927_Restored_Footage.jpg" data-title="Amsterdam in 1927 Restored Footage">
+    <img class="thumb" src="videos/Amsterdam_in_1927_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Amsterdam in 1927 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Archie_Roosevelt_in_1919_Restored_Footage.mp4" data-thumb="videos/Archie_Roosevelt_in_1919_Restored_Footage.jpg" data-title="Archie Roosevelt in 1919 Restored Footage">
+    <img class="thumb" src="videos/Archie_Roosevelt_in_1919_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Archie Roosevelt in 1919 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/At_the_Beach_in_Canada_in_the_1920s_Restored_Footage.mp4" data-thumb="videos/At_the_Beach_in_Canada_in_the_1920s_Restored_Footage.jpg" data-title="At the Beach in Canada in the 1920s Restored Footage">
+    <img class="thumb" src="videos/At_the_Beach_in_Canada_in_the_1920s_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">At the Beach in Canada in the 1920s Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/At_the_CafÃ©_in_Paris_in_the_1920s_Restored_Footage.mp4" data-thumb="videos/At_the_CafÃ©_in_Paris_in_the_1920s_Restored_Footage.jpg" data-title="At the Café in Paris in the 1920s Restored Footage">
+    <img class="thumb" src="videos/At_the_CafÃ©_in_Paris_in_the_1920s_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">At the Café in Paris in the 1920s Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Attendees_of_the_opening_Netherlands_in_1918_Restor.mp4" data-thumb="videos/Attendees_of_the_opening_Netherlands_in_1918_Restor.jpg" data-title="Attendees of the opening Netherlands in 1918 Restored Footage">
+    <img class="thumb" src="videos/Attendees_of_the_opening_Netherlands_in_1918_Restor.jpg" alt="Miniature">
+    <div class="video-title">Attendees of the opening Netherlands in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Babe_Ruth_hits_a_home_run_in_1920_Restored_Footage.mp4" data-thumb="videos/Babe_Ruth_hits_a_home_run_in_1920_Restored_Footage.jpg" data-title="Babe Ruth hits a home run in 1920 Restored Footage">
+    <img class="thumb" src="videos/Babe_Ruth_hits_a_home_run_in_1920_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Babe Ruth hits a home run in 1920 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Battery_Park_New_York_City_in_1911_Restored_Footage.mp4" data-thumb="videos/Battery_Park_New_York_City_in_1911_Restored_Footage.jpg" data-title="Battery Park New York City in 1911 Restored Footage">
+    <img class="thumb" src="videos/Battery_Park_New_York_City_in_1911_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Battery Park New York City in 1911 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/California_in_1935_Restored_Footage.mp4" data-thumb="videos/California_in_1935_Restored_Footage.jpg" data-title="California in 1935 Restored Footage">
+    <img class="thumb" src="videos/California_in_1935_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">California in 1935 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Calvin_Coolidge_in_1918_Restored_Footage.mp4" data-thumb="videos/Calvin_Coolidge_in_1918_Restored_Footage.jpg" data-title="Calvin Coolidge in 1918 Restored Footage">
+    <img class="thumb" src="videos/Calvin_Coolidge_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Calvin Coolidge in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Calvin_Coolidge_in_1919_Restored_Footage.mp4" data-thumb="videos/Calvin_Coolidge_in_1919_Restored_Footage.jpg" data-title="Calvin Coolidge in 1919 Restored Footage">
+    <img class="thumb" src="videos/Calvin_Coolidge_in_1919_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Calvin Coolidge in 1919 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Charlie_Chaplin_in_1925_Restored_Footage.mp4" data-thumb="videos/Charlie_Chaplin_in_1925_Restored_Footage.jpg" data-title="Charlie Chaplin in 1925 Restored Footage">
+    <img class="thumb" src="videos/Charlie_Chaplin_in_1925_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Charlie Chaplin in 1925 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Children_playing_on_the_street_in_1919_Restored_Footage.mp4" data-thumb="videos/Children_playing_on_the_street_in_1919_Restored_Footage.jpg" data-title="Children playing on the street in 1919 Restored Footage">
+    <img class="thumb" src="videos/Children_playing_on_the_street_in_1919_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Children playing on the street in 1919 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/City_Hall_Park_New_York_City_in_1911_Restored_Footage.mp4" data-thumb="videos/City_Hall_Park_New_York_City_in_1911_Restored_Footage.jpg" data-title="City Hall Park New York City in 1911 Restored Footage">
+    <img class="thumb" src="videos/City_Hall_Park_New_York_City_in_1911_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">City Hall Park New York City in 1911 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Cook_in_a_WWI_Army_Camp_Restored_Footage.mp4" data-thumb="videos/Cook_in_a_WWI_Army_Camp_Restored_Footage.jpg" data-title="Cook in a WWI Army Camp Restored Footage">
+    <img class="thumb" src="videos/Cook_in_a_WWI_Army_Camp_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Cook in a WWI Army Camp Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Delivering_a_mail_bag_to_a_moving_train_in_1903_Restored_Footage.mp4" data-thumb="videos/Delivering_a_mail_bag_to_a_moving_train_in_1903_Restored_Footage.jpg" data-title="Delivering a mail bag to a moving train in 1903 Restored Footage">
+    <img class="thumb" src="videos/Delivering_a_mail_bag_to_a_moving_train_in_1903_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Delivering a mail bag to a moving train in 1903 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Delivering_Mail_in_1903_Restored_Footage.mp4" data-thumb="videos/Delivering_Mail_in_1903_Restored_Footage.jpg" data-title="Delivering Mail in 1903 Restored Footage">
+    <img class="thumb" src="videos/Delivering_Mail_in_1903_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Delivering Mail in 1903 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Denmark_in_1902_Restored_Footage.mp4" data-thumb="videos/Denmark_in_1902_Restored_Footage.jpg" data-title="Denmark in 1902 Restored Footage">
+    <img class="thumb" src="videos/Denmark_in_1902_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Denmark in 1902 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Driving_in_New_York_City_in_1911_Restored_Footage.mp4" data-thumb="videos/Driving_in_New_York_City_in_1911_Restored_Footage.jpg" data-title="Driving in New York City in 1911 Restored Footage">
+    <img class="thumb" src="videos/Driving_in_New_York_City_in_1911_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Driving in New York City in 1911 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Driving_through_New_York_City_in_1911.mp4" data-thumb="videos/Driving_through_New_York_City_in_1911.jpg" data-title="Driving through New York City in 1911">
+    <img class="thumb" src="videos/Driving_through_New_York_City_in_1911.jpg" alt="Miniature">
+    <div class="video-title">Driving through New York City in 1911</div>
+</div>
+
+<div class="video-item" data-href="videos/Elderly_World_War_I_Refugee_in_1918_Restored_Footage.mp4" data-thumb="videos/Elderly_World_War_I_Refugee_in_1918_Restored_Footage.jpg" data-title="Elderly World War I Refugee in 1918 Restored Footage">
+    <img class="thumb" src="videos/Elderly_World_War_I_Refugee_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Elderly World War I Refugee in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Feeding_Birds_in_1923_Restored_Footage.mp4" data-thumb="videos/Feeding_Birds_in_1923_Restored_Footage.jpg" data-title="Feeding Birds in 1923 Restored Footage">
+    <img class="thumb" src="videos/Feeding_Birds_in_1923_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Feeding Birds in 1923 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Five_Generations_of_Family_together_in_1951_Restored_Footage.mp4" data-thumb="videos/Five_Generations_of_Family_together_in_1951_Restored_Footage.jpg" data-title="Five Generations of Family together in 1951 Restored Footage">
+    <img class="thumb" src="videos/Five_Generations_of_Family_together_in_1951_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Five Generations of Family together in 1951 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Franklin_D._Roosevelt_in_1934_Restored_Footage.mp4" data-thumb="videos/Franklin_D._Roosevelt_in_1934_Restored_Footage.jpg" data-title="Franklin D. Roosevelt in 1934 Restored Footage">
+    <img class="thumb" src="videos/Franklin_D._Roosevelt_in_1934_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Franklin D. Roosevelt in 1934 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/French_Chasseurs_in_1918_Restored_Footage.mp4" data-thumb="videos/French_Chasseurs_in_1918_Restored_Footage.jpg" data-title="French Chasseurs in 1918 Restored Footage">
+    <img class="thumb" src="videos/French_Chasseurs_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">French Chasseurs in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/German_POW_in_1918_Restored_Footage.mp4" data-thumb="videos/German_POW_in_1918_Restored_Footage.jpg" data-title="German POW in 1918 Restored Footage">
+    <img class="thumb" src="videos/German_POW_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">German POW in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Getting_out_of_a_horse-drawn_carriage_in_1924_Restored_Footage.mp4" data-thumb="videos/Getting_out_of_a_horse-drawn_carriage_in_1924_Restored_Footage.jpg" data-title="Getting out of a horse-drawn carriage in 1924 Restored Footage">
+    <img class="thumb" src="videos/Getting_out_of_a_horse-drawn_carriage_in_1924_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Getting out of a horse-drawn carriage in 1924 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Groningen_Netherlands_in_1919_Restored_Footage.mp4" data-thumb="videos/Groningen_Netherlands_in_1919_Restored_Footage.jpg" data-title="Groningen Netherlands in 1919 Restored Footage">
+    <img class="thumb" src="videos/Groningen_Netherlands_in_1919_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Groningen Netherlands in 1919 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Helsinki_Market_Square_in_1918_Restored_Footage.mp4" data-thumb="videos/Helsinki_Market_Square_in_1918_Restored_Footage.jpg" data-title="Helsinki Market Square in 1918 Restored Footage">
+    <img class="thumb" src="videos/Helsinki_Market_Square_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Helsinki Market Square in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Hollywood_Boulevard_in_the_1950s_Restored_Footage.mp4" data-thumb="videos/Hollywood_Boulevard_in_the_1950s_Restored_Footage.jpg" data-title="Hollywood Boulevard in the 1950s Restored Footage">
+    <img class="thumb" src="videos/Hollywood_Boulevard_in_the_1950s_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Hollywood Boulevard in the 1950s Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Joking_Soldier_in_1918_Restored_Footage.mp4" data-thumb="videos/Joking_Soldier_in_1918_Restored_Footage.jpg" data-title="Joking Soldier in 1918 Restored Footage">
+    <img class="thumb" src="videos/Joking_Soldier_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Joking Soldier in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Large_crowd_in_New_York_City_in_1918_Restored_Footage.mp4" data-thumb="videos/Large_crowd_in_New_York_City_in_1918_Restored_Footage.jpg" data-title="Large crowd in New York City in 1918 Restored Footage">
+    <img class="thumb" src="videos/Large_crowd_in_New_York_City_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Large crowd in New York City in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Leaving_the_Theater_in_1915_Restored_Footage.mp4" data-thumb="videos/Leaving_the_Theater_in_1915_Restored_Footage.jpg" data-title="Leaving the Theater in 1915 Restored Footage">
+    <img class="thumb" src="videos/Leaving_the_Theater_in_1915_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Leaving the Theater in 1915 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/London_in_1943_Restored_Footage.mp4" data-thumb="videos/London_in_1943_Restored_Footage.jpg" data-title="London in 1943 Restored Footage">
+    <img class="thumb" src="videos/London_in_1943_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">London in 1943 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Looking_at_the_camera_in_1919_Restored_Footage.mp4" data-thumb="videos/Looking_at_the_camera_in_1919_Restored_Footage.jpg" data-title="Looking at the camera in 1919 Restored Footage">
+    <img class="thumb" src="videos/Looking_at_the_camera_in_1919_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Looking at the camera in 1919 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Looking_at_the_camera_in_1923_Restored_Footage.mp4" data-thumb="videos/Looking_at_the_camera_in_1923_Restored_Footage.jpg" data-title="Looking at the camera in 1923 Restored Footage">
+    <img class="thumb" src="videos/Looking_at_the_camera_in_1923_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Looking at the camera in 1923 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Los_Angeles_in_the_1950s_Restored_Footage.mp4" data-thumb="videos/Los_Angeles_in_the_1950s_Restored_Footage.jpg" data-title="Los Angeles in the 1950s Restored Footage">
+    <img class="thumb" src="videos/Los_Angeles_in_the_1950s_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Los Angeles in the 1950s Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Montreal_in_the_1920s_Restored_Footage.mp4" data-thumb="videos/Montreal_in_the_1920s_Restored_Footage.jpg" data-title="Montreal in the 1920s Restored Footage">
+    <img class="thumb" src="videos/Montreal_in_the_1920s_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Montreal in the 1920s Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/New_York_City_Flatiron_Building_in_1911_Restored_Footage.mp4" data-thumb="videos/New_York_City_Flatiron_Building_in_1911_Restored_Footage.jpg" data-title="New York City Flatiron Building in 1911 Restored Footage">
+    <img class="thumb" src="videos/New_York_City_Flatiron_Building_in_1911_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">New York City Flatiron Building in 1911 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/New_York_City_in_1902_Restored_Old_Footage.mp4" data-thumb="videos/New_York_City_in_1902_Restored_Old_Footage.jpg" data-title="New York City in 1902 Restored Old Footage">
+    <img class="thumb" src="videos/New_York_City_in_1902_Restored_Old_Footage.jpg" alt="Miniature">
+    <div class="video-title">New York City in 1902 Restored Old Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/New_York_City_in_1906_Restored_Footage.mp4" data-thumb="videos/New_York_City_in_1906_Restored_Footage.jpg" data-title="New York City in 1906 Restored Footage">
+    <img class="thumb" src="videos/New_York_City_in_1906_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">New York City in 1906 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/New_York_City_in_1911_-_Restored_Footage.mp4" data-thumb="videos/New_York_City_in_1911_-_Restored_Footage.jpg" data-title="New York City in 1911 - Restored Footage">
+    <img class="thumb" src="videos/New_York_City_in_1911_-_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">New York City in 1911 - Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/New_York_City_in_1911_Restored_Footage(2).mp4" data-thumb="videos/New_York_City_in_1911_Restored_Footage(2).jpg" data-title="New York City in 1911 Restored Footage (2)">
+    <img class="thumb" src="videos/New_York_City_in_1911_Restored_Footage(2).jpg" alt="Miniature">
+    <div class="video-title">New York City in 1911 Restored Footage (2)</div>
+</div>
+
+<div class="video-item" data-href="videos/New_York_City_in_1911_Restored_Footage(3).mp4" data-thumb="videos/New_York_City_in_1911_Restored_Footage(3).jpg" data-title="New York City in 1911 Restored Footage (3)">
+    <img class="thumb" src="videos/New_York_City_in_1911_Restored_Footage(3).jpg" alt="Miniature">
+    <div class="video-title">New York City in 1911 Restored Footage (3)</div>
+</div>
+
+<div class="video-item" data-href="videos/New_York_City_in_1911_Restored_Footage.mp4" data-thumb="videos/New_York_City_in_1911_Restored_Footage.jpg" data-title="New York City in 1911 Restored Footage">
+    <img class="thumb" src="videos/New_York_City_in_1911_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">New York City in 1911 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/New_York_City_newsstand_in_the_1930s_Restored_Footage.mp4" data-thumb="videos/New_York_City_newsstand_in_the_1930s_Restored_Footage.jpg" data-title="New York City newsstand in the 1930s Restored Footage">
+    <img class="thumb" src="videos/New_York_City_newsstand_in_the_1930s_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">New York City newsstand in the 1930s Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Nijmegen_Netherlands_in_1919_Restored_Footage.mp4" data-thumb="videos/Nijmegen_Netherlands_in_1919_Restored_Footage.jpg" data-title="Nijmegen Netherlands in 1919 Restored Footage">
+    <img class="thumb" src="videos/Nijmegen_Netherlands_in_1919_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Nijmegen Netherlands in 1919 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Open-top_railroad_car_in_the_1920s_Restored_Footage.mp4" data-thumb="videos/Open-top_railroad_car_in_the_1920s_Restored_Footage.jpg" data-title="Open-top railroad car in the 1920s Restored Footage">
+    <img class="thumb" src="videos/Open-top_railroad_car_in_the_1920s_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Open-top railroad car in the 1920s Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Paris_CafÃ©_in_the_1920s_Restored_Footage.mp4" data-thumb="videos/Paris_CafÃ©_in_the_1920s_Restored_Footage.jpg" data-title="Paris Café in the 1920s Restored Footage">
+    <img class="thumb" src="videos/Paris_CafÃ©_in_the_1920s_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Paris Café in the 1920s Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Parisian_woman_in_the_1920s_Restored_Footage.mp4" data-thumb="videos/Parisian_woman_in_the_1920s_Restored_Footage.jpg" data-title="Parisian woman in the 1920s Restored Footage">
+    <img class="thumb" src="videos/Parisian_woman_in_the_1920s_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Parisian woman in the 1920s Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/People_around_London_in_1918_Restored_Footage.mp4" data-thumb="videos/People_around_London_in_1918_Restored_Footage.jpg" data-title="People around London in 1918 Restored Footage">
+    <img class="thumb" src="videos/People_around_London_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">People around London in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/People_at_a_Livestock_Market_in_1928_Restored_Footage.mp4" data-thumb="videos/People_at_a_Livestock_Market_in_1928_Restored_Footage.jpg" data-title="People at a Livestock Market in 1928 Restored Footage">
+    <img class="thumb" src="videos/People_at_a_Livestock_Market_in_1928_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">People at a Livestock Market in 1928 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/People_gathered_in_London_England_in_1918_Restored_Footage.mp4" data-thumb="videos/People_gathered_in_London_England_in_1918_Restored_Footage.jpg" data-title="People gathered in London England in 1918 Restored Footage">
+    <img class="thumb" src="videos/People_gathered_in_London_England_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">People gathered in London England in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/People_outside_a_Soup_Kitchen_in_Prague_1919_Restored_Footage.mp4" data-thumb="videos/People_outside_a_Soup_Kitchen_in_Prague_1919_Restored_Footage.jpg" data-title="People outside a Soup Kitchen in Prague 1919 Restored Footage">
+    <img class="thumb" src="videos/People_outside_a_Soup_Kitchen_in_Prague_1919_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">People outside a Soup Kitchen in Prague 1919 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Pilot_Quentin_Roosevelt_in_1918_Restored_Footage.mp4" data-thumb="videos/Pilot_Quentin_Roosevelt_in_1918_Restored_Footage.jpg" data-title="Pilot Quentin Roosevelt in 1918 Restored Footage">
+    <img class="thumb" src="videos/Pilot_Quentin_Roosevelt_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Pilot Quentin Roosevelt in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Plymouth_Vermont_in_1924_Restored_Footage.mp4" data-thumb="videos/Plymouth_Vermont_in_1924_Restored_Footage.jpg" data-title="Plymouth Vermont in 1924 Restored Footage">
+    <img class="thumb" src="videos/Plymouth_Vermont_in_1924_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Plymouth Vermont in 1924 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Residents_of_an_Eastern_European_village_in_1931_Restored_Footage.mp4" data-thumb="videos/Residents_of_an_Eastern_European_village_in_1931_Restored_Footage.jpg" data-title="Residents of an Eastern European village in 1931 Restored Footage">
+    <img class="thumb" src="videos/Residents_of_an_Eastern_European_village_in_1931_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Residents of an Eastern European village in 1931 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_from_1901_of_Victorian_people_in_North_Shields_England.mp4" data-thumb="videos/Restored_footage_from_1901_of_Victorian_people_in_North_Shields_England.jpg" data-title="Restored footage from 1901 of Victorian people in North Shields England">
+    <img class="thumb" src="videos/Restored_footage_from_1901_of_Victorian_people_in_North_Shields_England.jpg" alt="Miniature">
+    <div class="video-title">Restored footage from 1901 of Victorian people in North Shields England</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_Footage_from_1901_Rotherham_England_Police_walk_past_a_group_of_children.mp4" data-thumb="videos/Restored_Footage_from_1901_Rotherham_England_Police_walk_past_a_group_of_children.jpg" data-title="Restored Footage from 1901 Rotherham England: Police walk past a group of children">
+    <img class="thumb" src="videos/Restored_Footage_from_1901_Rotherham_England_Police_walk_past_a_group_of_children.jpg" alt="Miniature">
+    <div class="video-title">Restored Footage from 1901 Rotherham England: Police walk past a group of children</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_Immigrants_arriving_at_Ellis_Island_in_1903_Arriving_in_the_US.mp4" data-thumb="videos/Restored_footage_of_Immigrants_arriving_at_Ellis_Island_in_1903_Arriving_in_the_US.jpg" data-title="Restored footage of Immigrants arriving at Ellis Island in 1903: Arriving in the US">
+    <img class="thumb" src="videos/Restored_footage_of_Immigrants_arriving_at_Ellis_Island_in_1903_Arriving_in_the_US.jpg" alt="Miniature">
+    <div class="video-title">Restored footage of Immigrants arriving at Ellis Island in 1903: Arriving in the US</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_New_York_City_in_1911_A_busy_street_in_New_York_City.mp4" data-thumb="videos/Restored_footage_of_New_York_City_in_1911_A_busy_street_in_New_York_City.jpg" data-title="Restored footage of New York City in 1911: A busy street in New York City">
+    <img class="thumb" src="videos/Restored_footage_of_New_York_City_in_1911_A_busy_street_in_New_York_City.jpg" alt="Miniature">
+    <div class="video-title">Restored footage of New York City in 1911: A busy street in New York City</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_Footage_of_New_York_City_in_1911_Vehicles_and_pedestrians_pass_by_the_Flatiron_.mp4" data-thumb="videos/Restored_Footage_of_New_York_City_in_1911_Vehicles_and_pedestrians_pass_by_the_Flatiron_.jpg" data-title="Restored Footage of New York City in 1911: Vehicles and pedestrians pass by the Flatiron">
+    <img class="thumb" src="videos/Restored_Footage_of_New_York_City_in_1911_Vehicles_and_pedestrians_pass_by_the_Flatiron_.jpg" alt="Miniature">
+    <div class="video-title">Restored Footage of New York City in 1911: Vehicles and pedestrians pass by the Flatiron</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_New_York_City_in_1911_View_from_the_Flatiron_Building.mp4" data-thumb="videos/Restored_footage_of_New_York_City_in_1911_View_from_the_Flatiron_Building.jpg" data-title="Restored footage of New York City in 1911: View from the Flatiron Building">
+    <img class="thumb" src="videos/Restored_footage_of_New_York_City_in_1911_View_from_the_Flatiron_Building.jpg" alt="Miniature">
+    <div class="video-title">Restored footage of New York City in 1911: View from the Flatiron Building</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_San_Francisco_Chinatown_in_1944_Pedestrians_walking_down_a_sidewalk.mp4" data-thumb="videos/Restored_footage_of_San_Francisco_Chinatown_in_1944_Pedestrians_walking_down_a_sidewalk.jpg" data-title="Restored footage of San Francisco Chinatown in 1944: Pedestrians walking down a sidewalk">
+    <img class="thumb" src="videos/Restored_footage_of_San_Francisco_Chinatown_in_1944_Pedestrians_walking_down_a_sidewalk.jpg" alt="Miniature">
+    <div class="video-title">Restored footage of San Francisco Chinatown in 1944: Pedestrians walking down a sidewalk</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_San_Francisco_in_1906_Traveling_down_Market_Street_before_the_earthquake.mp4" data-thumb="videos/Restored_footage_of_San_Francisco_in_1906_Traveling_down_Market_Street_before_the_earthquake.jpg" data-title="Restored footage of San Francisco in 1906: Traveling down Market Street before the earthquake">
+    <img class="thumb" src="videos/Restored_footage_of_San_Francisco_in_1906_Traveling_down_Market_Street_before_the_earthquake.jpg" alt="Miniature">
+    <div class="video-title">Restored footage of San Francisco in 1906: Traveling down Market Street before the earthquake</div>
+</div>
+
+<div class="video-item" data-href="videos/Restored_footage_of_San_Francisco_in_1906_Traveling_down_Market_Street_in_a_horse-drawn_.mp4" data-thumb="videos/Restored_footage_of_San_Francisco_in_1906_Traveling_down_Market_Street_in_a_horse-drawn_.jpg" data-title="Restored footage of San Francisco in 1906: Traveling down Market Street in a horse-drawn">
+    <img class="thumb" src="videos/Restored_footage_of_San_Francisco_in_1906_Traveling_down_Market_Street_in_a_horse-drawn_.jpg" alt="Miniature">
+    <div class="video-title">Restored footage of San Francisco in 1906: Traveling down Market Street in a horse-drawn</div>
+</div>
+
+<div class="video-item" data-href="videos/Riding_an_electriquette_in_1915_Restored_Footage.mp4" data-thumb="videos/Riding_an_electriquette_in_1915_Restored_Footage.jpg" data-title="Riding an electriquette in 1915 Restored Footage">
+    <img class="thumb" src="videos/Riding_an_electriquette_in_1915_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Riding an electriquette in 1915 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Saint_John_New_Brunswick_Canada_in_1920_Restored_Footage.mp4" data-thumb="videos/Saint_John_New_Brunswick_Canada_in_1920_Restored_Footage.jpg" data-title="Saint John New Brunswick Canada in 1920 Restored Footage">
+    <img class="thumb" src="videos/Saint_John_New_Brunswick_Canada_in_1920_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Saint John New Brunswick Canada in 1920 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Salmon_Fisherman_in_the_1920s_Restored_Footage.mp4" data-thumb="videos/Salmon_Fisherman_in_the_1920s_Restored_Footage.jpg" data-title="Salmon Fisherman in the 1920s Restored Footage">
+    <img class="thumb" src="videos/Salmon_Fisherman_in_the_1920s_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Salmon Fisherman in the 1920s Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/San_Francisco_in_1906_Restored_Footage.mp4" data-thumb="videos/San_Francisco_in_1906_Restored_Footage.jpg" data-title="San Francisco in 1906 Restored Footage">
+    <img class="thumb" src="videos/San_Francisco_in_1906_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">San Francisco in 1906 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Shopping_in_Amersfoort_Netherlands_in_the_1920s_Restored_Footage.mp4" data-thumb="videos/Shopping_in_Amersfoort_Netherlands_in_the_1920s_Restored_Footage.jpg" data-title="Shopping in Amersfoort Netherlands in the 1920s Restored Footage">
+    <img class="thumb" src="videos/Shopping_in_Amersfoort_Netherlands_in_the_1920s_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Shopping in Amersfoort Netherlands in the 1920s Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Sitting_around_a_table_in_1923_Restored_Footage.mp4" data-thumb="videos/Sitting_around_a_table_in_1923_Restored_Footage.jpg" data-title="Sitting around a table in 1923 Restored Footage">
+    <img class="thumb" src="videos/Sitting_around_a_table_in_1923_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Sitting around a table in 1923 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Slicing_bread_in_1918_Restored_Footage.mp4" data-thumb="videos/Slicing_bread_in_1918_Restored_Footage.jpg" data-title="Slicing bread in 1918 Restored Footage">
+    <img class="thumb" src="videos/Slicing_bread_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Slicing bread in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Soldiers_celebrate_the_Armistice_in_1918_Restored_Footage.mp4" data-thumb="videos/Soldiers_celebrate_the_Armistice_in_1918_Restored_Footage.jpg" data-title="Soldiers celebrate the Armistice in 1918 Restored Footage">
+    <img class="thumb" src="videos/Soldiers_celebrate_the_Armistice_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Soldiers celebrate the Armistice in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Special_delivery_in_1903_Restored_Footage.mp4" data-thumb="videos/Special_delivery_in_1903_Restored_Footage.jpg" data-title="Special delivery in 1903 Restored Footage">
+    <img class="thumb" src="videos/Special_delivery_in_1903_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Special delivery in 1903 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Students_in_1923_Restored_Footage.mp4" data-thumb="videos/Students_in_1923_Restored_Footage.jpg" data-title="Students in 1923 Restored Footage">
+    <img class="thumb" src="videos/Students_in_1923_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Students in 1923 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Teddy_Roosevelt_in_1918_Restored_Footage.mp4" data-thumb="videos/Teddy_Roosevelt_in_1918_Restored_Footage.jpg" data-title="Teddy Roosevelt in 1918 Restored Footage">
+    <img class="thumb" src="videos/Teddy_Roosevelt_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Teddy Roosevelt in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Theodore_Roosevelt_in_1897_Restored_Footage.mp4" data-thumb="videos/Theodore_Roosevelt_in_1897_Restored_Footage.jpg" data-title="Theodore Roosevelt in 1897 Restored Footage">
+    <img class="thumb" src="videos/Theodore_Roosevelt_in_1897_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Theodore Roosevelt in 1897 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Theodore_Roosevelt_in_1915_Restored_Footage.mp4" data-thumb="videos/Theodore_Roosevelt_in_1915_Restored_Footage.jpg" data-title="Theodore Roosevelt in 1915 Restored Footage">
+    <img class="thumb" src="videos/Theodore_Roosevelt_in_1915_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Theodore Roosevelt in 1915 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Theodore_Roosevelt_in_1917_Restored_Footage.mp4" data-thumb="videos/Theodore_Roosevelt_in_1917_Restored_Footage.jpg" data-title="Theodore Roosevelt in 1917 Restored Footage">
+    <img class="thumb" src="videos/Theodore_Roosevelt_in_1917_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Theodore Roosevelt in 1917 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Tokyo_in_the_1940s_Restored_Footage.mp4" data-thumb="videos/Tokyo_in_the_1940s_Restored_Footage.jpg" data-title="Tokyo in the 1940s Restored Footage">
+    <img class="thumb" src="videos/Tokyo_in_the_1940s_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Tokyo in the 1940s Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Tug_of_War_in_1914_Restored_Footage.mp4" data-thumb="videos/Tug_of_War_in_1914_Restored_Footage.jpg" data-title="Tug of War in 1914 Restored Footage">
+    <img class="thumb" src="videos/Tug_of_War_in_1914_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Tug of War in 1914 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/US_Army_Soldier_enjoying_his_food_in_1918_Restored_Footage.mp4" data-thumb="videos/US_Army_Soldier_enjoying_his_food_in_1918_Restored_Footage.jpg" data-title="US Army Soldier enjoying his food in 1918 Restored Footage">
+    <img class="thumb" src="videos/US_Army_Soldier_enjoying_his_food_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">US Army Soldier enjoying his food in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/US_Soldier_eating_in_1918_Restored_Footage.mp4" data-thumb="videos/US_Soldier_eating_in_1918_Restored_Footage.jpg" data-title="US Soldier eating in 1918 Restored Footage">
+    <img class="thumb" src="videos/US_Soldier_eating_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">US Soldier eating in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/US_Soldiers_in_1918_Restored_Footage.mp4" data-thumb="videos/US_Soldiers_in_1918_Restored_Footage.jpg" data-title="US Soldiers in 1918 Restored Footage">
+    <img class="thumb" src="videos/US_Soldiers_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">US Soldiers in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Waving_goodbye_in_1921_Restored_Footage.mp4" data-thumb="videos/Waving_goodbye_in_1921_Restored_Footage.jpg" data-title="Waving goodbye in 1921 Restored Footage">
+    <img class="thumb" src="videos/Waving_goodbye_in_1921_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Waving goodbye in 1921 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Westminster_London_in_1943_Restored_Footage.mp4" data-thumb="videos/Westminster_London_in_1943_Restored_Footage.jpg" data-title="Westminster London in 1943 Restored Footage">
+    <img class="thumb" src="videos/Westminster_London_in_1943_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Westminster London in 1943 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/William_Howard_Taft_in_1910_Restored_Footage.mp4" data-thumb="videos/William_Howard_Taft_in_1910_Restored_Footage.jpg" data-title="William Howard Taft in 1910 Restored Footage">
+    <img class="thumb" src="videos/William_Howard_Taft_in_1910_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">William Howard Taft in 1910 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/William_McKinley_in_1901_Restored_Footage.mp4" data-thumb="videos/William_McKinley_in_1901_Restored_Footage.jpg" data-title="William McKinley in 1901 Restored Footage">
+    <img class="thumb" src="videos/William_McKinley_in_1901_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">William McKinley in 1901 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Winston_Churchill_in_1918_Restored_Footage.mp4" data-thumb="videos/Winston_Churchill_in_1918_Restored_Footage.jpg" data-title="Winston Churchill in 1918 Restored Footage">
+    <img class="thumb" src="videos/Winston_Churchill_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Winston Churchill in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Winter_Scenes_in_Ottawa_Canada_in_1942_Restored_Footage.mp4" data-thumb="videos/Winter_Scenes_in_Ottawa_Canada_in_1942_Restored_Footage.jpg" data-title="Winter Scenes in Ottawa Canada in 1942 Restored Footage">
+    <img class="thumb" src="videos/Winter_Scenes_in_Ottawa_Canada_in_1942_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Winter Scenes in Ottawa Canada in 1942 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Woodrow_Wilson_in_1918_Restored_Footage.mp4" data-thumb="videos/Woodrow_Wilson_in_1918_Restored_Footage.jpg" data-title="Woodrow Wilson in 1918 Restored Footage">
+    <img class="thumb" src="videos/Woodrow_Wilson_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Woodrow Wilson in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Young_German_POW_in_1918_Restored_Footage.mp4" data-thumb="videos/Young_German_POW_in_1918_Restored_Footage.jpg" data-title="Young German POW in 1918 Restored Footage">
+    <img class="thumb" src="videos/Young_German_POW_in_1918_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Young German POW in 1918 Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/Young_PelÃ©_in_Color_Restored_Footage.mp4" data-thumb="videos/Young_PelÃ©_in_Color_Restored_Footage.jpg" data-title="Young Pelé in Color Restored Footage">
+    <img class="thumb" src="videos/Young_PelÃ©_in_Color_Restored_Footage.jpg" alt="Miniature">
+    <div class="video-title">Young Pelé in Color Restored Footage</div>
+</div>
+
+<div class="video-item" data-href="videos/1901_Restored_Footage_of_Miners_leaving_in_the_mines..mp4" data-thumb="videos/1901_Restored_Footage_of_Miners_leaving_in_the_mines..jpg" data-title="1901 Restored Footage of Miners leaving in the mines">
+    <img class="thumb" src="videos/1901_Restored_Footage_of_Miners_leaving_in_the_mines..jpg" alt="Miniature">
+    <div class="video-title">1901 Restored Footage of Miners leaving in the mines</div>
+</div>
+
+<div class="video-item" data-href="videos/1920s_Footage_of_All-Black_Town_of_Boley_Oklahoma_Restored.mp4" data-thumb="videos/1920s_Footage_of_All-Black_Town_of_Boley_Oklahoma_Restored.jpg" data-title="1920s Footage of All-Black Town of Boley Oklahoma Restored">
+    <img class="thumb" src="videos/1920s_Footage_of_All-Black_Town_of_Boley_Oklahoma_Restored.jpg" alt="Miniature">
+    <div class="video-title">1920s Footage of All-Black Town of Boley Oklahoma Restored</div>
+</div>
+
+<div class="video-item" data-href="videos/1926_Restored_Footage_of_Tulsa_Oklahoma_shoe.mp4" data-thumb="videos/1926_Restored_Footage_of_Tulsa_Oklahoma_shoe.jpg" data-title="1926 Restored Footage of Tulsa Oklahoma">
+    <img class="thumb" src="videos/1926_Restored_Footage_of_Tulsa_Oklahoma_shoe.jpg" alt="Miniature">
+    <div class="video-title">1926 Restored Footage of Tulsa Oklahoma</div>
+</div>
